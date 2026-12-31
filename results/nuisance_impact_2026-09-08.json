@@ -1,0 +1,880 @@
+{
+  "_what": "Phase 6 measurement 2: the six cosmological parameters' widths with the nuisances marginalised over against held at their best fit.",
+  "produced_by": "code/nuisance_impact.py",
+  "utc": "2026-09-09T00:34:22Z",
+  "method_5_6_preference_reached": "item 4 (see the module docstring and A31); items 1 and 2 are not available and item 3 retains no samples at a thickness that means 'fixed'",
+  "vintages": {
+    "Planck 2018 (PR3)": {
+      "vintage": "Planck 2018 (PR3)",
+      "n_sampled": 27,
+      "n_nuisance": 21,
+      "nuisance_names": [
+        "calPlanck",
+        "acib217",
+        "xi",
+        "asz143",
+        "aps100",
+        "aps143",
+        "aps143217",
+        "aps217",
+        "aksz",
+        "kgal100",
+        "kgal143",
+        "kgal143217",
+        "kgal217",
+        "galfTE100",
+        "galfTE100143",
+        "galfTE100217",
+        "galfTE143",
+        "galfTE143217",
+        "galfTE217",
+        "cal0",
+        "cal2"
+      ],
+      "sigma_marginal": {
+        "omegabh2": 0.00014574571998722462,
+        "omegach2": 0.00117817965237439,
+        "theta": 0.000311681669344772,
+        "tau": 0.007303482936169381,
+        "logA": 0.014146106005981122,
+        "ns": 0.00415376243116573
+      },
+      "sigma_fixed_all_nuisances": {
+        "omegabh2": 0.00013263565213431205,
+        "omegach2": 0.0011492575485995535,
+        "theta": 0.000309949287782882,
+        "tau": 0.007176235609079675,
+        "logA": 0.013439590170941347,
+        "ns": 0.003375197909772217
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.9100483509631587,
+        "omegach2": 0.9754518729664446,
+        "theta": 0.9944418240394699,
+        "tau": 0.9825771719874181,
+        "logA": 0.9500558079558394,
+        "ns": 0.8125640225469002
+      },
+      "inflation_marginal_over_fixed": {
+        "omegabh2": 1.0988427141718788,
+        "omegach2": 1.025165902812716,
+        "theta": 1.0055892419507786,
+        "tau": 1.0177317655134828,
+        "logA": 1.052569745509605,
+        "ns": 1.2306722575109843
+      },
+      "per_nuisance_group": {
+        "calibration (calPlanck, cal0, cal2)": {
+          "parameters": [
+            "calPlanck",
+            "cal0",
+            "cal2"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9981528088270731,
+            "omegach2": 0.9955783471849667,
+            "theta": 0.9987433358270735,
+            "tau": 0.9973944337777814,
+            "logA": 0.9656558566299469,
+            "ns": 0.995980689672616
+          }
+        },
+        "galactic dust TT (kgal*)": {
+          "parameters": [
+            "kgal100",
+            "kgal143",
+            "kgal143217",
+            "kgal217"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9981369102685574,
+            "omegach2": 0.999692965549703,
+            "theta": 0.9997583907808749,
+            "tau": 0.9998078882820797,
+            "logA": 0.9986145118679259,
+            "ns": 0.9927183312817814
+          }
+        },
+        "galactic dust TE (galfTE*)": {
+          "parameters": [
+            "galfTE100",
+            "galfTE100143",
+            "galfTE100217",
+            "galfTE143",
+            "galfTE143217",
+            "galfTE217"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9964948398799737,
+            "omegach2": 0.998674804725241,
+            "theta": 0.9988215456040108,
+            "tau": 0.9990929271631434,
+            "logA": 0.999016599853637,
+            "ns": 0.999525412660229
+          }
+        },
+        "point sources (aps*)": {
+          "parameters": [
+            "aps100",
+            "aps143",
+            "aps143217",
+            "aps217"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9820971320606827,
+            "omegach2": 0.9952040086898661,
+            "theta": 0.9988694202143916,
+            "tau": 0.9968193136683373,
+            "logA": 0.9970748137560163,
+            "ns": 0.954144971303874
+          }
+        },
+        "SZ and CIB (acib217, asz143, aksz, xi)": {
+          "parameters": [
+            "acib217",
+            "asz143",
+            "aksz",
+            "xi"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9887350805885985,
+            "omegach2": 0.9988888214848879,
+            "theta": 0.9998835618090889,
+            "tau": 0.9980862109881389,
+            "logA": 0.996859974296033,
+            "ns": 0.9535928914547741
+          }
+        }
+      },
+      "method_5_6_item_3_slices": {
+        "fraction of the marginal width, max_j |nu_j-nu_hat_j|/sigma_j": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 22,
+            "weight_kept": 38.0,
+            "weight_fraction": 0.0006568939289171622,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 7283,
+            "weight_kept": 16740.0,
+            "weight_fraction": 0.2893790623703499,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9861407995814742,
+              "omegach2": 0.9984342241592377,
+              "theta": 0.9933997375915514,
+              "tau": 1.0150976328824974,
+              "logA": 1.0036559855957459,
+              "ns": 0.9566233547650296
+            }
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 21463,
+            "weight_kept": 49134.0,
+            "weight_fraction": 0.8493638500898908,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.995913736841562,
+              "omegach2": 0.9959282842139339,
+              "theta": 0.9953917482284148,
+              "tau": 1.0011862830957254,
+              "logA": 0.9981798835408272,
+              "ns": 0.9855551695343827
+            }
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 25224,
+            "weight_kept": 57847.0,
+            "weight_fraction": 0.9999827133176601,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 1.000006273237877,
+              "omegach2": 1.000008611324446,
+              "theta": 1.000007490152213,
+              "tau": 0.9999964662861706,
+              "logA": 0.9999766187047109,
+              "ns": 1.0000045725814544
+            }
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 25225,
+            "weight_kept": 57848.0,
+            "weight_fraction": 1.0,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 1.0,
+              "omegach2": 1.0,
+              "theta": 1.0,
+              "tau": 1.0,
+              "logA": 1.0,
+              "ns": 1.0
+            }
+          }
+        ],
+        "fraction of the best-fit value, max_j |nu_j-nu_hat_j|/|nu_hat_j|": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 7,
+            "weight_kept": 25.0,
+            "weight_fraction": 0.00043216705849813305,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 23,
+            "weight_kept": 100.0,
+            "weight_fraction": 0.0017286682339925322,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 35,
+            "weight_kept": 165.0,
+            "weight_fraction": 0.002852302586087678,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 43,
+            "weight_kept": 197.0,
+            "weight_fraction": 0.0034054764209652884,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 65,
+            "weight_kept": 269.0,
+            "weight_fraction": 0.004650117549439912,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 94,
+            "weight_kept": 374.0,
+            "weight_fraction": 0.006465219195132071,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          }
+        ],
+        "Mahalanobis radius in the nuisance block": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 165,
+            "weight_kept": 381.0,
+            "weight_fraction": 0.006586225971511548,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 15744,
+            "weight_kept": 36210.0,
+            "weight_fraction": 0.6259507675286959,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9882940263715587,
+              "omegach2": 1.0013642241324061,
+              "theta": 0.9960785516534906,
+              "tau": 1.0061131930308134,
+              "logA": 0.9952185227084803,
+              "ns": 0.9692854855300619
+            }
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 25222,
+            "weight_kept": 57845.0,
+            "weight_fraction": 0.9999481399529803,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9999229000375477,
+              "omegach2": 1.0000117948808924,
+              "theta": 0.9999110164203655,
+              "tau": 1.0000030967884834,
+              "logA": 1.0000020122087383,
+              "ns": 0.9999644329920948
+            }
+          }
+        ]
+      },
+      "best_fit_nuisances": {
+        "calPlanck": 1.000442,
+        "acib217": 46.05402,
+        "xi": 0.6567009,
+        "asz143": 7.083803,
+        "aps100": 248.2123,
+        "aps143": 50.67985,
+        "aps143217": 53.30959,
+        "aps217": 121.8608,
+        "aksz": 0.00384693,
+        "kgal100": 8.802494,
+        "kgal143": 11.00657,
+        "kgal143217": 20.15894,
+        "kgal217": 95.45041,
+        "galfTE100": 0.1138247,
+        "galfTE100143": 0.1345639,
+        "galfTE100217": 0.4787342,
+        "galfTE143": 0.2248485,
+        "galfTE143217": 0.6649451,
+        "galfTE217": 2.082494,
+        "cal0": 0.9997421,
+        "cal2": 0.9981871
+      },
+      "shipped_covmat_check": {
+        "file": "data/extracted/chains_PR3_base_plikHM/base/plikHM_TTTEEE_lowl_lowE_lensing/dist/base_plikHM_TTTEEE_lowl_lowE_lensing.covmat",
+        "order_matches_sampled_list": true,
+        "max_rel_dev_of_diagonal": 7.763043375330625e-05,
+        "max_abs_dev_of_correlation": 0.00011731492049180461
+      },
+      "estimator": "Gaussian conditional (Schur complement) on the chain's weighted covariance; METHOD 5.6 item 4 as added by ASSUMPTIONS A31",
+      "label": "indicated - a conditional estimated under a Gaussian approximation to the posterior, not a rerun with the nuisances fixed"
+    },
+    "Planck 2013 (PR1)": {
+      "vintage": "Planck 2013 (PR1)",
+      "n_sampled": 20,
+      "n_nuisance": 14,
+      "nuisance_names": [
+        "aps100",
+        "aps143",
+        "aps217",
+        "acib143",
+        "acib217",
+        "asz143",
+        "psr",
+        "cibr",
+        "ncib",
+        "cal0",
+        "cal2",
+        "xi",
+        "aksz",
+        "bm_1_1"
+      ],
+      "sigma_marginal": {
+        "omegabh2": 0.0002829205783587602,
+        "omegach2": 0.002671261633672799,
+        "theta": 0.000633490551469422,
+        "tau": 0.01305203626336989,
+        "logA": 0.024790766388701587,
+        "ns": 0.0073054491728933415
+      },
+      "sigma_fixed_all_nuisances": {
+        "omegabh2": 0.0002409239947759826,
+        "omegach2": 0.0025872330873659972,
+        "theta": 0.0006260934292294714,
+        "tau": 0.012592147362190808,
+        "logA": 0.023916303099242475,
+        "ns": 0.006287320002748745
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.8515605198236113,
+        "omegach2": 0.9685434982303592,
+        "theta": 0.988323231936463,
+        "tau": 0.9647649690899385,
+        "logA": 0.9647262502599496,
+        "ns": 0.8606342818834007
+      },
+      "inflation_marginal_over_fixed": {
+        "omegabh2": 1.1743146572919279,
+        "omegach2": 1.032478150777033,
+        "theta": 1.0118147258773411,
+        "tau": 1.0365218804983132,
+        "logA": 1.036563480811832,
+        "ns": 1.1619337284724625
+      },
+      "per_nuisance_group": {
+        "calibration (cal0, cal2)": {
+          "parameters": [
+            "cal0",
+            "cal2"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9998337014688554,
+            "omegach2": 0.999776470558362,
+            "theta": 0.9999085666901852,
+            "tau": 0.999929154099397,
+            "logA": 0.9999373392155646,
+            "ns": 0.9997515296168276
+          }
+        },
+        "beam eigenmode (bm_1_1)": {
+          "parameters": [
+            "bm_1_1"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9979616473662232,
+            "omegach2": 0.9951407232161302,
+            "theta": 0.9992129141832443,
+            "tau": 0.998804818913731,
+            "logA": 0.9998339965352825,
+            "ns": 0.9988959221845196
+          }
+        },
+        "point sources (aps*, psr)": {
+          "parameters": [
+            "aps100",
+            "aps143",
+            "aps217",
+            "psr"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9825762830934177,
+            "omegach2": 0.9919293830698316,
+            "theta": 0.9978098034775817,
+            "tau": 0.9961832992484747,
+            "logA": 0.995989961604547,
+            "ns": 0.9854587289511729
+          }
+        },
+        "CIB (acib143, acib217, cibr, ncib)": {
+          "parameters": [
+            "acib143",
+            "acib217",
+            "cibr",
+            "ncib"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9933257027329785,
+            "omegach2": 0.9998295985251341,
+            "theta": 0.9998993372024898,
+            "tau": 0.9952449635501758,
+            "logA": 0.9902905807443837,
+            "ns": 0.9798006929808839
+          }
+        },
+        "SZ (asz143, aksz, xi)": {
+          "parameters": [
+            "asz143",
+            "aksz",
+            "xi"
+          ],
+          "sigma_fixed_over_marginal": {
+            "omegabh2": 0.9979572541394379,
+            "omegach2": 0.9998160551073617,
+            "theta": 0.999892120679213,
+            "tau": 0.9984866187626597,
+            "logA": 0.9961353040099771,
+            "ns": 0.9912614395482408
+          }
+        }
+      },
+      "method_5_6_item_3_slices": {
+        "fraction of the marginal width, max_j |nu_j-nu_hat_j|/sigma_j": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 170,
+            "weight_kept": 400.0,
+            "weight_fraction": 0.0022541942101021715,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 14443,
+            "weight_kept": 32582.0,
+            "weight_fraction": 0.18361538938387237,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.976245251510144,
+              "omegach2": 0.9852025854236006,
+              "theta": 0.9823800609671813,
+              "tau": 0.9957114309166522,
+              "logA": 1.002659200115406,
+              "ns": 0.9838278434259544
+            }
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 58892,
+            "weight_kept": 131864.0,
+            "weight_fraction": 0.7431176633022818,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9952096378538391,
+              "omegach2": 0.995270717532744,
+              "theta": 0.9979887516390488,
+              "tau": 1.0006001389742252,
+              "logA": 1.000740494348385,
+              "ns": 0.9879365834683485
+            }
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 78334,
+            "weight_kept": 177364.0,
+            "weight_fraction": 0.9995322547014038,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9999351737278771,
+              "omegach2": 0.9999782237027256,
+              "theta": 1.000056894477309,
+              "tau": 1.0000848921594918,
+              "logA": 1.0000771177927832,
+              "ns": 0.9999801306094107
+            }
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 78373,
+            "weight_kept": 177447.0,
+            "weight_fraction": 1.0,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 1.0,
+              "omegach2": 1.0,
+              "theta": 1.0,
+              "tau": 1.0,
+              "logA": 1.0,
+              "ns": 1.0
+            }
+          }
+        ],
+        "fraction of the best-fit value, max_j |nu_j-nu_hat_j|/|nu_hat_j|": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          }
+        ],
+        "Mahalanobis radius in the nuisance block": [
+          {
+            "threshold": 0.25,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 0.5,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 1.0,
+            "samples_kept": 0,
+            "weight_kept": 0.0,
+            "weight_fraction": 0.0,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 2.0,
+            "samples_kept": 37,
+            "weight_kept": 87.0,
+            "weight_fraction": 0.0004902872406972223,
+            "sigma_slice_over_marginal": null,
+            "note": "fewer than 200 samples; no width computed"
+          },
+          {
+            "threshold": 3.0,
+            "samples_kept": 2203,
+            "weight_kept": 4997.0,
+            "weight_fraction": 0.028160521169701375,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9256261387133046,
+              "omegach2": 0.9743477799652549,
+              "theta": 1.013550362780717,
+              "tau": 0.9789355833261923,
+              "logA": 0.9994077215617143,
+              "ns": 0.9219401907901598
+            }
+          },
+          {
+            "threshold": 5.0,
+            "samples_kept": 55423,
+            "weight_kept": 123859.0,
+            "weight_fraction": 0.698005601672612,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 0.9792765801263924,
+              "omegach2": 0.9924334417298739,
+              "theta": 1.0000962374236357,
+              "tau": 0.9980928444193965,
+              "logA": 0.9983647453599622,
+              "ns": 0.9759556151531682
+            }
+          },
+          {
+            "threshold": 8.0,
+            "samples_kept": 78324,
+            "weight_kept": 177309.0,
+            "weight_fraction": 0.9992223029975148,
+            "sigma_slice_over_marginal": {
+              "omegabh2": 1.0000641330156799,
+              "omegach2": 0.9999324397071979,
+              "theta": 0.9999853482541425,
+              "tau": 1.0001650476449822,
+              "logA": 1.0000613296596352,
+              "ns": 0.9998542879106916
+            }
+          }
+        ]
+      },
+      "best_fit_nuisances": {
+        "aps100": 152.4768,
+        "aps143": 63.32429,
+        "aps217": 116.9712,
+        "acib143": 0.0,
+        "acib217": 27.17895,
+        "asz143": 6.804097,
+        "psr": 0.916238,
+        "cibr": 0.4064716,
+        "ncib": 0.6013821,
+        "cal0": 1.000581,
+        "cal2": 0.9964661,
+        "xi": 0.02916232,
+        "aksz": 0.8885288,
+        "bm_1_1": 0.7917695
+      },
+      "shipped_covmat_check": {
+        "file": "data/extracted/chains_PR1/base_planck_lowl_lowLike/base/planck_lowl_lowLike/dist/base_planck_lowl_lowLike.covmat",
+        "order_matches_sampled_list": true,
+        "max_rel_dev_of_diagonal": 3.9738332390015785e-05,
+        "max_abs_dev_of_correlation": 0.00010188734668675412
+      },
+      "estimator": "Gaussian conditional (Schur complement) on the chain's weighted covariance; METHOD 5.6 item 4 as added by ASSUMPTIONS A31",
+      "label": "indicated - a conditional estimated under a Gaussian approximation to the posterior, not a rerun with the nuisances fixed"
+    }
+  },
+  "not_testable": {
+    "Planck 2015 (PR2)": "no baseline chain held; not reproducible",
+    "WMAP 1-year (2003)": "no public chain, and no nuisance parameter to fix",
+    "WMAP 3/5/7/9-year": "chains held and the test is possible with the single nuisance A_SZ; reported in this file"
+  },
+  "wmap": {
+    "WMAP 3-year (2006)": {
+      "sampled_cosmological_names_in_this_release": [
+        "omegabh2",
+        "omegach2",
+        "theta",
+        "tau",
+        "ns",
+        "logA"
+      ],
+      "correlation_with_A_SZ": {
+        "omegabh2": 0.11408721711198559,
+        "omegach2": -0.0269125684353936,
+        "theta": 0.02253701601311616,
+        "tau": -0.004690414686165216,
+        "ns": -0.07082671941433175,
+        "logA": -0.01865952715880598
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.9934707378134711,
+        "omegach2": 0.9996377912325095,
+        "theta": 0.9997460091989487,
+        "tau": 0.9999889999445353,
+        "ns": 0.9974886344299886,
+        "logA": 0.9998258958669803
+      },
+      "note": "with one nuisance the conditional sd is sigma*sqrt(1-rho^2) exactly, under the same Gaussian approximation as the Planck rows"
+    },
+    "WMAP 5-year (2008)": {
+      "sampled_cosmological_names_in_this_release": [
+        "omegabh2",
+        "omegach2",
+        "omegal",
+        "tau",
+        "ns002",
+        "a002"
+      ],
+      "correlation_with_A_SZ": {
+        "omegabh2": 0.1280337029799817,
+        "omegach2": -0.09662304480887059,
+        "omegal": 0.1149841542361647,
+        "tau": 0.014726532678726183,
+        "ns002": -0.07660996398669034,
+        "a002": -0.03996329924708639
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.9917698174986138,
+        "omegach2": 0.9953210473067788,
+        "omegal": 0.993367325954802,
+        "tau": 0.9998915587378775,
+        "ns002": 0.9970611382548002,
+        "a002": 0.9992011482746043
+      },
+      "note": "with one nuisance the conditional sd is sigma*sqrt(1-rho^2) exactly, under the same Gaussian approximation as the Planck rows"
+    },
+    "WMAP 7-year (2011)": {
+      "sampled_cosmological_names_in_this_release": [
+        "omegabh2",
+        "omegach2",
+        "omegal",
+        "tau",
+        "ns002",
+        "a002"
+      ],
+      "correlation_with_A_SZ": {
+        "omegabh2": 0.14892777378535874,
+        "omegach2": -0.10457701650994947,
+        "omegal": 0.12320827050869021,
+        "tau": 0.02161146279775218,
+        "ns002": -0.046396665241180225,
+        "a002": -0.060583770632917984
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.9888480763976522,
+        "omegach2": 0.9945167910185719,
+        "omegal": 0.992380835203027,
+        "tau": 0.9997664450639167,
+        "ns002": 0.9989230948649139,
+        "a002": 0.99816311629708
+      },
+      "note": "with one nuisance the conditional sd is sigma*sqrt(1-rho^2) exactly, under the same Gaussian approximation as the Planck rows"
+    },
+    "WMAP 9-year (2013)": {
+      "sampled_cosmological_names_in_this_release": [
+        "omegabh2",
+        "omegach2",
+        "omegal",
+        "tau",
+        "ns002",
+        "a002"
+      ],
+      "correlation_with_A_SZ": {
+        "omegabh2": 0.039200945067789164,
+        "omegach2": -0.08018932969573758,
+        "omegal": 0.07342196032046923,
+        "tau": 0.005151535754520912,
+        "ns002": -0.038888851569658524,
+        "a002": -0.020009262538341403
+      },
+      "ratio_fixed_over_marginal": {
+        "omegabh2": 0.9992313475395936,
+        "omegach2": 0.9967796503756226,
+        "omegal": 0.9973009654776733,
+        "tau": 0.9999867307516485,
+        "ns002": 0.9992435424978202,
+        "a002": 0.9997997946652478
+      },
+      "note": "with one nuisance the conditional sd is sigma*sqrt(1-rho^2) exactly, under the same Gaussian approximation as the Planck rows"
+    }
+  }
+}

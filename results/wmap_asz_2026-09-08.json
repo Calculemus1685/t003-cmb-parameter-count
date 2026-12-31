@@ -1,0 +1,101 @@
+{
+  "_what": "Phase 6 measurement 1 for WMAP: A_SZ posterior width, and the ratio that follows only under an inferred prior range.",
+  "produced_by": "code/wmap_asz.py",
+  "utc": "2026-09-09T00:32:39Z",
+  "prior_status": "NOT READ FROM ANY FILE. No WMAP release distributes the sampler configuration; the chains' logfile.txt line 1 names ../../Inifile/Params/lcdm.ini, which LAMBDA does not ship, and a search of the four likelihood-code distributions for a prior on A_SZ returns nothing. The range below is inferred from the chain's own support and is labelled `indicated` wherever it is used.",
+  "vintages": {
+    "WMAP 3-year (2006)": {
+      "chain_dir": "data/extracted/wmap/wmap3_lcdm_wmap_chains_v2p2",
+      "n_samples": 25052,
+      "weight_sum": 100665.0,
+      "mu_post": 1.0262289375250235,
+      "sigma_post": 0.5733248999279295,
+      "chain_support": [
+        2.634525e-05,
+        1.999949
+      ],
+      "distance_of_support_from_[0,2]": [
+        2.634525e-05,
+        5.100000000002325e-05
+      ],
+      "inferred_prior_range": [
+        0.0,
+        2.0
+      ],
+      "sigma_prior_indicated": 0.5773502691896258,
+      "r_indicated": 0.9930278559195158,
+      "class_R1_indicated": "floating",
+      "status": "indicated - the prior is inferred from the chain support, not read from a configuration file"
+    },
+    "WMAP 5-year (2008)": {
+      "chain_dir": "data/extracted/wmap/wmap5_lcdm_sz_lens_wmap5_chains_v3/chain1",
+      "n_samples": 20401,
+      "weight_sum": 99997.0,
+      "mu_post": 1.0352685631969218,
+      "sigma_post": 0.5765192996138223,
+      "chain_support": [
+        0.0002586544,
+        1.999971
+      ],
+      "distance_of_support_from_[0,2]": [
+        0.0002586544,
+        2.9000000000056758e-05
+      ],
+      "inferred_prior_range": [
+        0.0,
+        2.0
+      ],
+      "sigma_prior_indicated": 0.5773502691896258,
+      "r_indicated": 0.9985607184751644,
+      "class_R1_indicated": "floating",
+      "status": "indicated - the prior is inferred from the chain support, not read from a configuration file"
+    },
+    "WMAP 7-year (2011)": {
+      "chain_dir": "data/extracted/wmap/wmap7_lcdm_sz_lens_wmap7_chains_norm_v4/chain1",
+      "n_samples": 17818,
+      "weight_sum": 99998.0,
+      "mu_post": 0.9741308761359537,
+      "sigma_post": 0.5736675120869024,
+      "chain_support": [
+        0.0002154112,
+        1.999851
+      ],
+      "distance_of_support_from_[0,2]": [
+        0.0002154112,
+        0.00014899999999995472
+      ],
+      "inferred_prior_range": [
+        0.0,
+        2.0
+      ],
+      "sigma_prior_indicated": 0.5773502691896258,
+      "r_indicated": 0.9936212775861478,
+      "class_R1_indicated": "floating",
+      "status": "indicated - the prior is inferred from the chain support, not read from a configuration file"
+    },
+    "WMAP 9-year (2013)": {
+      "chain_dir": "data/extracted/wmap/wmap9_lcdm_wmap9_chains_v5",
+      "n_samples": 1296570,
+      "weight_sum": 5604304.0,
+      "mu_post": 0.9713082061512298,
+      "sigma_post": 0.5768378337666498,
+      "chain_support": [
+        2.321179418036e-06,
+        1.9999980719140722
+      ],
+      "distance_of_support_from_[0,2]": [
+        2.321179418036e-06,
+        1.9280859278048013e-06
+      ],
+      "inferred_prior_range": [
+        0.0,
+        2.0
+      ],
+      "sigma_prior_indicated": 0.5773502691896258,
+      "r_indicated": 0.9991124358118074,
+      "class_R1_indicated": "floating",
+      "status": "indicated - the prior is inferred from the chain support, not read from a configuration file"
+    }
+  },
+  "WMAP 1-year (2003)": "No sampled non-cosmological parameter, and no public MCMC chain (D8). Nothing to classify and nothing that could be classified. not reproducible."
+}

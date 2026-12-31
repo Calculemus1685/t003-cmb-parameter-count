@@ -1,0 +1,36 @@
+{
+  "_what": "Published Planck 2018 parameter values, transcribed by hand from the PDF on disk for the METHOD.md section 6 chain validation. Nothing here is from memory (brief section 4).",
+  "source": {
+    "paper": "Planck Collaboration VI (2018), Planck 2018 results. VI. Cosmological parameters",
+    "arxiv": "arXiv:1807.06209",
+    "version_on_disk": "v4, 9 Aug 2021",
+    "file": "data/papers/arXiv_1807.06209.pdf",
+    "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+    "table": "Table 1",
+    "table_caption_first_line": "Base-LCDM cosmological parameters from Planck TT,TE,EE+lowE+lensing.",
+    "page": 15,
+    "column": "Plik [1]",
+    "column_meaning": "marginalized mean and 68% error from the default Plik-likelihood analysis; NOT the 'Plik best fit' column",
+    "transcribed_by": "Phase 3, 2026-09-08, read from `pdftotext -layout` output of the PDF on disk and checked character by character against the rendered page",
+    "cross_check": {
+      "table": "Table 2",
+      "page": 16,
+      "column": "TT,TE,EE+lowE+lensing 68% limits",
+      "result": "identical for all six sampled parameters and for H0, Omega_m and sigma_8; Table 2's caption states it is the same baseline as Table 1"
+    }
+  },
+  "_units_note": "u_mu and u_sigma are the units of the last printed digit of the published mean and of the published uncertainty, used by the METHOD section 6.2 rounding-aware tolerance.",
+  "sampled": {
+    "omegabh2":  {"latex": "\\Omega_b h^2",       "mu": 0.02237, "sigma": 0.00015, "u_mu": 1e-5, "u_sigma": 1e-5, "printed": "0.02237 +/- 0.00015", "symmetric": true},
+    "omegach2":  {"latex": "\\Omega_c h^2",       "mu": 0.1200,  "sigma": 0.0012,  "u_mu": 1e-4, "u_sigma": 1e-4, "printed": "0.1200 +/- 0.0012",   "symmetric": true},
+    "theta":     {"latex": "100\\theta_{MC}",     "mu": 1.04092, "sigma": 0.00031, "u_mu": 1e-5, "u_sigma": 1e-5, "printed": "1.04092 +/- 0.00031", "symmetric": true},
+    "tau":       {"latex": "\\tau",               "mu": 0.0544,  "sigma": 0.0073,  "u_mu": 1e-4, "u_sigma": 1e-4, "printed": "0.0544 +/- 0.0073",   "symmetric": true},
+    "logA":      {"latex": "\\ln(10^{10} A_s)",   "mu": 3.044,   "sigma": 0.014,   "u_mu": 1e-3, "u_sigma": 1e-3, "printed": "3.044 +/- 0.014",     "symmetric": true},
+    "ns":        {"latex": "n_s",                 "mu": 0.9649,  "sigma": 0.0042,  "u_mu": 1e-4, "u_sigma": 1e-4, "printed": "0.9649 +/- 0.0042",   "symmetric": true}
+  },
+  "derived_reported_not_gating": {
+    "H0":        {"latex": "H_0 [km/s/Mpc]",      "mu": 67.36,   "sigma": 0.54,    "u_mu": 1e-2, "u_sigma": 1e-2, "printed": "67.36 +/- 0.54",      "symmetric": true},
+    "omegam":    {"latex": "\\Omega_m",           "mu": 0.3153,  "sigma": 0.0073,  "u_mu": 1e-4, "u_sigma": 1e-4, "printed": "0.3153 +/- 0.0073",   "symmetric": true},
+    "sigma8":    {"latex": "\\sigma_8",           "mu": 0.8111,  "sigma": 0.0060,  "u_mu": 1e-4, "u_sigma": 1e-4, "printed": "0.8111 +/- 0.0060",   "symmetric": true}
+  }
+}

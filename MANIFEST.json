@@ -1,0 +1,550 @@
+{
+ ".gitignore": {
+  "bytes": 162,
+  "sha256": "6321b41b08202fe33cc9b347c34895d9cfdbad3d397ab46238523b448bd304d1"
+ },
+ "ASSUMPTIONS.md": {
+  "bytes": 56767,
+  "sha256": "8003badbba87bd71dcd86a2f78d4a42120a3fd2cbad878c5db75db15e4d359bd"
+ },
+ "DISCREPANCIES.md": {
+  "bytes": 50693,
+  "sha256": "8e976f825d8fd7685f83235af18db9a85c22d3433871330556a13762c7a90df7"
+ },
+ "LICENSE": {
+  "bytes": 1103,
+  "sha256": "e80b312f2bdbee8e00ee575d992c12ad9f6d2085cad7021157d9f57ab47088db"
+ },
+ "METHOD.md": {
+  "bytes": 35208,
+  "sha256": "cb634dded0070cc8fa5fed1ffac28267fce2d10be1b769091e40c1fcef213dde"
+ },
+ "README.md": {
+  "bytes": 2406,
+  "sha256": "06dabd503e436120b60dd5225dd27c2b72b3ded702e86e3c4cafbed73959d5c7"
+ },
+ "code/build_series.py": {
+  "bytes": 9692,
+  "sha256": "94aac12f2958c70237034baa6ccf373ad9e6bfc65445b57b8242e990fb90de73"
+ },
+ "code/check_zip_duplicates.py": {
+  "bytes": 1659,
+  "sha256": "abebbc816a20251d0f2b5f30d1b945e78955aa7a88dd75589e587d72f5fb279f"
+ },
+ "code/classify.py": {
+  "bytes": 20084,
+  "sha256": "386cc030907140dd00e28e176f267a2e15e748fdfd4c84e4252cdb5267268ad2"
+ },
+ "code/clikdata.py": {
+  "bytes": 5604,
+  "sha256": "5e540090bf356a14b7cc1e9b762c095d0a61a7da53f343bc407b8142b61c0c19"
+ },
+ "code/count_n.py": {
+  "bytes": 40866,
+  "sha256": "3da268254711b90d8e43188795a0c7340afcd16d415ab6a458f5c643437f396d"
+ },
+ "code/extract_paramfiles.py": {
+  "bytes": 5261,
+  "sha256": "2da59ecfbb99ef267703448198138577b33b30254e5565b0fc3e0b0204ce8fdd"
+ },
+ "code/fetch.py": {
+  "bytes": 4575,
+  "sha256": "f4597100a6350e770a177407f9fe4f5fd53fd39d259a245ecf75bedf587a96d2"
+ },
+ "code/make_figures.py": {
+  "bytes": 12891,
+  "sha256": "6584cd117e4cf73a3db49652cc7d2ee3fc26fe56ab2e5f8a57e08c7958e723bf"
+ },
+ "code/nuisance_impact.py": {
+  "bytes": 15779,
+  "sha256": "f4480158f882584736ad267bbd251bcbe125ab95b937e85ceb5ea5d15ab3014f"
+ },
+ "code/param_audit.py": {
+  "bytes": 50332,
+  "sha256": "d912d315a4d2d4a44410f9ce22627941b775bf70d5eddaa744151641af408396"
+ },
+ "code/paramfiles.py": {
+  "bytes": 6926,
+  "sha256": "a8fb77a3f6cc729ac22f0a7b3af7f64f9dc3d561f2c5704129896f980f532d2d"
+ },
+ "code/pdf_find.py": {
+  "bytes": 922,
+  "sha256": "dd91c03f9efb35cfe4c8e5d7243909b07da74fc25f7aef9579f5e9e5c9887533"
+ },
+ "code/validate_chain.py": {
+  "bytes": 10716,
+  "sha256": "292b39b435d06f795fab6ad02a30dc3de9f0a8e0e2c74269e0f4c143178709a4"
+ },
+ "code/wmap_asz.py": {
+  "bytes": 5172,
+  "sha256": "aea7609ffcd2201fd7f59ecc4353ef899a563cc8116af5d349378c72bae04ff5"
+ },
+ "code/wmap_chain.py": {
+  "bytes": 3885,
+  "sha256": "0d88c370bf05676681175191d795d9069fc3edfba4ab5df9b7d05de0ef5d2a75"
+ },
+ "code/write_classification_tables.py": {
+  "bytes": 12190,
+  "sha256": "65bc5a237e768dcd75d663a1492af36eb2600959b626e704c4edde7a7f417a78"
+ },
+ "code/write_n_tables.py": {
+  "bytes": 4366,
+  "sha256": "873e35ea8bc8d9d31e43b468b4e2e04788b5b981edae66c9d6ed59ab18b9a7a1"
+ },
+ "code/write_tables.py": {
+  "bytes": 8756,
+  "sha256": "f82d77ff781bc90cd67083fe56325016a4ab326a9e48be86bd9ee0f4cba2f58b"
+ },
+ "data/download_log.json": {
+  "bytes": 25865,
+  "sha256": "268ab11c8c12320cd7226329d6f529855bfa15aa067be31975c893f3eeaff01f",
+  "entries": 40
+ },
+ "paper/figures/prior_posterior.png": {
+  "bytes": 38674,
+  "sha256": "aa28d102463831df8a03b9c619ee1741772cc55f274e2f0be307cd069bbc2097"
+ },
+ "paper/figures/ratios.png": {
+  "bytes": 41720,
+  "sha256": "146db0a868218c4728808e437e2c5962406db3ed4501d5582dc38a38fdc7068c"
+ },
+ "paper/figures/series.png": {
+  "bytes": 30616,
+  "sha256": "3f2b7123c64d0a253a75cf636675a86a48cb095139aa2f689bea65380a571396"
+ },
+ "paper/figures/spectrum.png": {
+  "bytes": 58798,
+  "sha256": "cde6b2d85e619a5d7e9b68535c22b6b747313a6eb5d8460932f49108ae3cdc82"
+ },
+ "paper/paper.md": {
+  "bytes": 72511,
+  "sha256": "1826e301ab5b6a668ebb10eabbd5a1e2504c4fc7dd9128c0bdc9de5b5761648f"
+ },
+ "paper/paper.pdf": {
+  "bytes": 633222,
+  "sha256": "ff2443d2e7e01515407aa6006e8d6317cef789f6da6ff9b9d538607fb43f59b0"
+ },
+ "paper/paper.tex": {
+  "bytes": 73523,
+  "sha256": "2bfcc06418e5c5d52c46cee72c5e4c4b6b04151df876a679e70feeb334eb2bd8"
+ },
+ "paper.json": {
+  "bytes": 2237,
+  "sha256": "5ba02f59584f361f85b35e63de8248a1bd638f916e670cca08139792a56ad6d8",
+  "keys": [
+   "title",
+   "date",
+   "version_of",
+   "authors",
+   "produced_with",
+   "responsible_researcher",
+   "contact",
+   "repository",
+   "review",
+   "review_verdicts",
+   "field",
+   "further_fields",
+   "keywords",
+   "licence",
+   "method",
+   "environment",
+   "recompute",
+   "data",
+   "findings",
+   "not_included"
+  ]
+ },
+ "report/REPLY.md": {
+  "bytes": 1930,
+  "sha256": "49b685b6a700e458c01b6af78108c0ec8d01800f8b1299da56a734038122a727"
+ },
+ "requirements.txt": {
+  "bytes": 225,
+  "sha256": "c193609cab31a1d01a7b1c7c123d4a365fb2ad50a3c18783192a61729eba5620"
+ },
+ "results/ADVOCATUS_DIABOLI.md": {
+  "bytes": 13641,
+  "sha256": "a6143020b2f604e7f2f08e63485223176dd2afeed894ba3825333b4d652461af"
+ },
+ "results/CLASSIFICATION_TABLES.md": {
+  "bytes": 17383,
+  "sha256": "fefdc0072f7041afbed9429ba8e464d00a5417f4a01776274f5f36681c875422"
+ },
+ "results/ERROR_CHECKLIST.md": {
+  "bytes": 11474,
+  "sha256": "0dd3af9d313ac61d7845018b73e50da5b868265fbcddcabb938a32abedc948ac"
+ },
+ "results/N_TABLES.md": {
+  "bytes": 10808,
+  "sha256": "87b617bb97711189091b8f4912a87e624909c2d0e3fdd202c5de7abbe548cf2e"
+ },
+ "results/PARAMETER_TABLES.md": {
+  "bytes": 52535,
+  "sha256": "efa91c1b25b97c80d8be4064d707dc5b8ae5b8c4fcad4f7bfc9a8034b88b6ca0"
+ },
+ "results/SERIES.md": {
+  "bytes": 4949,
+  "sha256": "03d2c5ab50b8cdb7371c914974b39e1a7c11e0f5af1f91e61c0ce70ee8cd4681"
+ },
+ "results/chain_validation_2018_baseline.json": {
+  "bytes": 17201,
+  "sha256": "da45b1824eb9b8d93f84ec6bb820537e34425fcf4c1adb846bfcb0834fba7cdc",
+  "keys": [
+   "_what",
+   "produced_by",
+   "utc",
+   "input_sha256",
+   "chain_directory",
+   "preconditions",
+   "chain_geometry",
+   "sampled",
+   "derived_not_gating",
+   "verdict",
+   "verdict_detail"
+  ]
+ },
+ "results/classification_2026-09-08.json": {
+  "bytes": 71578,
+  "sha256": "fdd58b4fb47cbe90c581421f1e631956cd2175961d68b2d6e9049c361b370598",
+  "keys": [
+   "_what",
+   "produced_by",
+   "utc",
+   "rules",
+   "sampled_sets_from",
+   "vintages",
+   "vintages_not_testable"
+  ]
+ },
+ "results/classification_PR1_2026-09-08.csv": {
+  "bytes": 5980,
+  "sha256": "7831383e4d32ee91f530b267896b4589684d19b2282bb2bceb46b42e29c3dfa2",
+  "columns": [
+   "vintage",
+   "name",
+   "symbol",
+   "klass",
+   "component",
+   "sub_component",
+   "prior_kind",
+   "prior_of_record",
+   "sigma_prior",
+   "sigma_prior_bound_by",
+   "mu_post",
+   "sigma_post",
+   "sigma_post_mc_scale",
+   "margestats_sddev",
+   "margestats_rel_dev",
+   "r",
+   "D_KL_nat",
+   "class_R1",
+   "class_R2",
+   "class_R3",
+   "borderline_R1",
+   "range_limited"
+  ],
+  "rows": 20
+ },
+ "results/classification_PR3_2026-09-08.csv": {
+  "bytes": 8508,
+  "sha256": "a7570adb78cf845200fed1ac4f57e930f3c3c2c06a44399d91a11a664741e048",
+  "columns": [
+   "vintage",
+   "name",
+   "symbol",
+   "klass",
+   "component",
+   "sub_component",
+   "prior_kind",
+   "prior_of_record",
+   "sigma_prior",
+   "sigma_prior_bound_by",
+   "mu_post",
+   "sigma_post",
+   "sigma_post_mc_scale",
+   "margestats_sddev",
+   "margestats_rel_dev",
+   "r",
+   "D_KL_nat",
+   "class_R1",
+   "class_R2",
+   "class_R3",
+   "borderline_R1",
+   "range_limited"
+  ],
+  "rows": 27
+ },
+ "results/derived_check_PR1_2026-09-08.csv": {
+  "bytes": 4294,
+  "sha256": "22900236c771b707ef1a6ada05a7d6b1c7f61a33239a637c4529936c74573978",
+  "columns": [
+   "vintage",
+   "name",
+   "paramnames_starred_derived",
+   "has_param_line",
+   "param_line",
+   "param_line_says_sampled",
+   "ranges_row_present",
+   "ranges_bounds_distinct",
+   "sampler_verdict",
+   "signatures_agree",
+   "method_ranges_signature_would_say",
+   "ranges_signature_agrees_with_star"
+  ],
+  "rows": 46
+ },
+ "results/derived_check_PR3_2026-09-08.csv": {
+  "bytes": 8433,
+  "sha256": "cba4744693ae629d77243b012dd1b2ae2fb2eb002cb7df3203e4b9e6d951d351",
+  "columns": [
+   "vintage",
+   "name",
+   "paramnames_starred_derived",
+   "has_param_line",
+   "param_line",
+   "param_line_says_sampled",
+   "ranges_row_present",
+   "ranges_bounds_distinct",
+   "sampler_verdict",
+   "signatures_agree",
+   "method_ranges_signature_would_say",
+   "ranges_signature_agrees_with_star"
+  ],
+  "rows": 94
+ },
+ "results/env-2026-09-08.json": {
+  "bytes": 549,
+  "sha256": "d38ef902946182e9ba767da2fdcf63e28fd7b897e4d2e0f00e80319bdad117c6",
+  "keys": [
+   "python",
+   "executable",
+   "platform",
+   "packages",
+   "missing",
+   "pdflatex",
+   "git"
+  ]
+ },
+ "results/figure_values_2026-09-09.json": {
+  "bytes": 2166,
+  "sha256": "5c5d95bc1cdfb8a9c9968b894de52f1a1f19a328870ac9dba3ed6fe2ceaf6cfc",
+  "keys": [
+   "aps143",
+   "cal2",
+   "ratios",
+   "series",
+   "spectrum",
+   "xi"
+  ]
+ },
+ "results/n_counts_2026-09-09.csv": {
+  "bytes": 2421,
+  "sha256": "cb2e3f2617bf73c4209f8858658a2626b434099d6ef98b03cdc45bb35b0b7798",
+  "columns": [
+   "vintage",
+   "component",
+   "spectra",
+   "ell_ranges_used",
+   "N1",
+   "N2",
+   "N3_fsky1",
+   "N4",
+   "label"
+  ],
+  "rows": 23
+ },
+ "results/n_counts_2026-09-09.json": {
+  "bytes": 43760,
+  "sha256": "c632e85622a9874fab71e548ceee9f68a40dad2131dd423f1f16db80da0baf71",
+  "keys": [
+   "record",
+   "written_utc",
+   "script",
+   "conventions",
+   "planck",
+   "wmap",
+   "published_cross_checks",
+   "robustness"
+  ]
+ },
+ "results/nuisance_impact_2026-09-08.json": {
+  "bytes": 29099,
+  "sha256": "4febbb5a7388503c21d693cdb273ee6ed90a1173e59dfa767ce45fad8598c560",
+  "keys": [
+   "_what",
+   "produced_by",
+   "utc",
+   "method_5_6_preference_reached",
+   "vintages",
+   "not_testable",
+   "wmap"
+  ]
+ },
+ "results/parameter_audit_2026-09-08.json": {
+  "bytes": 239196,
+  "sha256": "43eab6cdc923f8b28ca26ac839410baf0802d1a43dba7749673204e35ad8d9f4",
+  "keys": [
+   "record",
+   "written_utc",
+   "method",
+   "boundary_rule",
+   "vintages",
+   "order",
+   "counts_table"
+  ]
+ },
+ "results/parameter_counts_2026-09-08.csv": {
+  "bytes": 2692,
+  "sha256": "01716fa91f3630b3327c63ac4f32b253b3761ae44a5afeb458e1787eb40d7359",
+  "columns": [
+   "vintage",
+   "P_field",
+   "P_field_statement",
+   "P_field_source",
+   "C_sampled_cosmological",
+   "U_sampled_nuisance",
+   "F1_fixed_external",
+   "F2_fixed_theory_or_convention",
+   "F3_boundary",
+   "R_relation",
+   "B_beam_modes_not_sampled",
+   "D_derived",
+   "H_hardcoded_enumerated",
+   "P_varied_total",
+   "P_varied_status",
+   "P_full_excluding_H",
+   "P_full_including_H_lower_bound",
+   "P_full_status",
+   "P_boundary"
+  ],
+  "rows": 8
+ },
+ "results/parameter_table_PR1_2026-09-08.csv": {
+  "bytes": 19646,
+  "sha256": "e012d8d28db0e8f59170e2e8254db19a265d8946a6f076b1c0f69d3e5c7c6220",
+  "columns": [
+   "vintage",
+   "name",
+   "symbol",
+   "status",
+   "klass",
+   "role",
+   "prior_type",
+   "prior",
+   "prior_source",
+   "fitted_to",
+   "config_line",
+   "evidence"
+  ],
+  "rows": 81
+ },
+ "results/parameter_table_PR3_2026-09-08.csv": {
+  "bytes": 37486,
+  "sha256": "7857d0c2d24f5d7a3e0fd7b489939984c3091e16976582a11532cc9647ff16d4",
+  "columns": [
+   "vintage",
+   "name",
+   "symbol",
+   "status",
+   "klass",
+   "role",
+   "prior_type",
+   "prior",
+   "prior_source",
+   "fitted_to",
+   "config_line",
+   "evidence"
+  ],
+  "rows": 138
+ },
+ "results/published_table_2018VI.json": {
+  "bytes": 3010,
+  "sha256": "00f0dc4839c5a70c6caa1f3654087c578a8d3e1091748c109deedf7afa326ecc",
+  "keys": [
+   "_what",
+   "source",
+   "_units_note",
+   "sampled",
+   "derived_reported_not_gating"
+  ]
+ },
+ "results/series_2026-09-09.csv": {
+  "bytes": 2057,
+  "sha256": "f78354ded2a21a5149c065a5263fbb5954941b2f33f1aab452fb66fd2e43e750",
+  "columns": [
+   "year",
+   "release",
+   "data combination",
+   "P_field",
+   "P_varied (sampled)",
+   "P_full (RUBRIC 1.2)",
+   "P_full incl. hard-coded (lower bound)",
+   "P_full status",
+   "N1",
+   "N2",
+   "N1_unbinned",
+   "N3 (f_sky=1, upper bound)",
+   "N4 (covariance-aware)",
+   "N4 covers N1 of",
+   "multipole ranges used",
+   "N1/P_field",
+   "N1/P_full",
+   "N1_unbinned/P_full",
+   "N2/P_full",
+   "N3/P_full",
+   "orders of magnitude spanned by N/P_full",
+   "N label"
+  ],
+  "rows": 8
+ },
+ "results/vintage_sources_2026-09-08.json": {
+  "bytes": 24309,
+  "sha256": "f7cbc4981b8a46ba4b97727d17f148f758fc7e0e9334bd3e45523f96e9923f9c",
+  "keys": [
+   "record",
+   "written_utc",
+   "caveat",
+   "WMAP1_2003",
+   "WMAP3_2006",
+   "WMAP5_2008",
+   "WMAP7_2011",
+   "WMAP9_2013",
+   "PLANCK_2013_PR1",
+   "PLANCK_2015_PR2"
+  ]
+ },
+ "results/wmap_asz_2026-09-08.json": {
+  "bytes": 3740,
+  "sha256": "8f4202acafcab6f5ddd916fac309660fc3ab3f93be21af7be243efd9b6911364",
+  "keys": [
+   "_what",
+   "produced_by",
+   "utc",
+   "prior_status",
+   "vintages",
+   "WMAP 1-year (2003)"
+  ]
+ },
+ "results/wmap_chain_identity_2026-09-08.json": {
+  "bytes": 14995,
+  "sha256": "0aa26f34a629b69a97a7c676d65974c363af7b4a0acae4dced8771a56138ec93",
+  "keys": [
+   "record",
+   "written_utc",
+   "reader",
+   "published_comparison_values",
+   "runs",
+   "verdict",
+   "observation_for_phase_6",
+   "asz_is_sampled_in_every_wmap_vintage_retrieved"
+  ]
+ },
+ "review/reply.md": {
+  "bytes": 1930,
+  "sha256": "49b685b6a700e458c01b6af78108c0ec8d01800f8b1299da56a734038122a727"
+ },
+ "review/review.md": {
+  "bytes": 15336,
+  "sha256": "b485b74ad915ed5ea2db945db966ac4ab66722410798d4e74449dda74662d67d"
+ }
+}

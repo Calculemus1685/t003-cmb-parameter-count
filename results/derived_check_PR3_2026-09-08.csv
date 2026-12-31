@@ -1,0 +1,95 @@
+vintage,name,paramnames_starred_derived,has_param_line,param_line,param_line_says_sampled,ranges_row_present,ranges_bounds_distinct,sampler_verdict,signatures_agree,method_ranges_signature_would_say,ranges_signature_agrees_with_star
+Planck 2018 (PR3),omegabh2,False,True,0.0221 0.005 0.1 0.0001 0.0001,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),omegach2,False,True,0.12 0.001 0.99 0.001 0.0005,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),theta,False,True,1.0411 0.5 10 0.0004 0.0002,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),tau,False,True,0.06 0.01 0.8 0.006 0.003,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),logA,False,True,3.1 1.61 3.91 0.001 0.001,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),ns,False,True,0.96 0.8 1.2 0.004 0.002,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),calPlanck,False,True,1 0.9 1.1 0.002 0.0005,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),acib217,False,True,67 0 200 10 1.2,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),xi,False,True,0 0 1 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),asz143,False,True,7 0 10 2 0.6,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),aps100,False,True,257 0 400 24 17,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),aps143,False,True,47  0 400 10 3,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),aps143217,False,True,40 0 400 12 2,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),aps217,False,True,104  0 400 13 2.5,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),aksz,False,True,0 0 10 3 1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),kgal100,False,True,7 0 50 2 1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),kgal143,False,True,9 0 50 2 1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),kgal143217,False,True,21 0 100 4 1.5,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),kgal217,False,True,80 0 400 15 2,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE100,False,True,0.13 0 10 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE100143,False,True,0.13 0 10 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE100217,False,True,0.46 0 10 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE143,False,True,0.207 0 10 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE143217,False,True,0.69 0 10 0.1 0.1,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),galfTE217,False,True,1.938 0 10 0.2 0.2,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),cal0,False,True,1.0002 0 3 0.001 0.0005,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),cal2,False,True,0.99805 0 3 0.001 0.0005,True,True,True,sampled,True,sampled,True
+Planck 2018 (PR3),H0,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),omegal,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),omegam,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),omegamh2,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),omeganuh2,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),omegamh3,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),S8,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),s8omegamp5,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),s8omegamp25,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),s8h5,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),rdragh,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),rmsdeflect,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),zrei,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),A,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),clamp,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DL40,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DL220,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DL810,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DL1420,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DL2000,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),ns02,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),yheused,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),YpBBN,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DHBBN,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),age,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),zstar,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),rstar,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),thetastar,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DAstar,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),zdrag,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),rdrag,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),kd,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),thetad,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),zeq,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),keq,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),thetaeq,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),thetarseq,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),Hubble015,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DM015,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),Hubble038,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DM038,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),Hubble051,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DM051,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),Hubble061,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DM061,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),Hubble233,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),DM233,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),fsigma8z015,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8z015,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),fsigma8z038,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8z038,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),fsigma8z051,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8z051,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),fsigma8z061,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8z061,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),fsigma8z233,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),sigma8z233,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),f2000_143,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),f2000_x,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),f2000_217,True,False,,False,False,False,derived,True,derived,True
+Planck 2018 (PR3),chi2_lensing,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),chi2_simall,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),chi2_lowl,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),chi2_plik,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),chi2_prior,True,False,,False,True,True,derived,True,sampled,False
+Planck 2018 (PR3),chi2_CMB,True,False,,False,True,True,derived,True,sampled,False

@@ -1,0 +1,1578 @@
+{
+ "record": "Phase 7 of T003. N under the four conventions of METHOD 4, with the multipole ranges actually used, per release.",
+ "written_utc": "2026-09-09T01:04:37.614215+00:00",
+ "script": "code/count_n.py",
+ "conventions": {
+  "N1": "length of the data vector actually used after all ell cuts, summed over spectra and frequency cross-spectra; the field's preferred convention",
+  "N2": "N1 deduplicated over frequency cross-spectra: (spectrum type, bin)",
+  "N3": "sum (2l+1) f_sky per spectrum over the range used; upper bound; primary value at f_sky = 1 because METHOD 4 forbids guessing f_sky",
+  "N4": "p^2 / tr(R^2) of the bandpower covariance, where a shipped file carries it"
+ },
+ "planck": {
+  "Planck 2018 (PR3)": {
+   "combination": "TT,TE,EE+lowE+lensing (base_plikHM_TTTEEE_lowl_lowE_lensing)",
+   "combination_source": "the run's own .likelihoods file, which names smicadx12_Dec5_ftl_mv2_ndclpp_p_teb_consext8, simall_100x143_offlike5_EE_Aplanck_B, commander_dx12_v3_2_29 and plik_rd12_HM_v22b_TTTEEE",
+   "components": {
+    "plik_rd12_HM_v22b_TTTEEE": {
+     "label": "Planck 2018 high-ell TT,TE,EE",
+     "path": "data/extracted/baseline/plc_3.0/hi_l/plik/plik_rd12_HM_v22b_TTTEEE.clik",
+     "mdb": {
+      "nbins": 645,
+      "n_component": 15,
+      "lmin": 30,
+      "m_channel_T": 3,
+      "m_channel_P": 3,
+      "lmax": 2508,
+      "criterion": "gauss",
+      "lkl_type": "smica",
+      "unit": 1
+     },
+     "channels": [
+      "100T",
+      "143T",
+      "217T",
+      "100P",
+      "143P",
+      "217P"
+     ],
+     "n_bins_stored_nbins": 645,
+     "n_multipole_bins_nq": 215,
+     "N1": 2289,
+     "N1_per_spectrum": {
+      "TT": 765,
+      "EE": 762,
+      "TE": 762
+     },
+     "N2": 613,
+     "N2_per_spectrum": {
+      "TT": 215,
+      "EE": 199,
+      "TE": 199
+     },
+     "ell_range_per_cross_spectrum": {
+      "EE 100Px100P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "EE 100Px143P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "EE 100Px217P": {
+       "lmin": 505,
+       "lmax": 999,
+       "bandpowers": 55
+      },
+      "EE 143Px143P": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "EE 143Px217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "EE 217Px217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TE 100Tx100P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "TE 100Tx143P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "TE 100Tx217P": {
+       "lmin": 505,
+       "lmax": 999,
+       "bandpowers": 55
+      },
+      "TE 143Tx143P": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TE 143Tx217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TE 217Tx217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TT 100Tx100T": {
+       "lmin": 30,
+       "lmax": 1197,
+       "bandpowers": 136
+      },
+      "TT 143Tx143T": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TT 143Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      },
+      "TT 217Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      }
+     },
+     "ell_range_per_spectrum": {
+      "EE": {
+       "lmin": 30,
+       "lmax": 1996
+      },
+      "TE": {
+       "lmin": 30,
+       "lmax": 1996
+      },
+      "TT": {
+       "lmin": 30,
+       "lmax": 2508
+      }
+     },
+     "N3_fsky1": 14268399.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 6294181.0,
+      "EE": 3987109.0,
+      "TE": 3987109.0
+     },
+     "N1_unbinned_per_cross_spectrum": 22865,
+     "N2_unbinned_coadded": 6413,
+     "N2_unbinned_coadded_per_spectrum": {
+      "TT": 2479,
+      "EE": 1967,
+      "TE": 1967
+     },
+     "N4": 1058.3882001525487,
+     "N4_over_N1": 0.4623801660780029,
+     "layout_check": {
+      "mean |corr| within a bin": 0.008147321199707751,
+      "mean |corr| across bins": 0.0010194720248604945
+     },
+     "files_sha256": {
+      "wq": "9273f776750c1a0df161574cbef78436d57628d03e4b9af078da59d89905e35f",
+      "criterion_gauss_mask": "499683fd567d223f17ab51a9eb0cb72e4b8c1fa8f27d87ccd26a5cbd869defc7",
+      "criterion_gauss_ordering": "9c9feefa2d7539942dd75199204d102b374479355792a8d40a33597419ca2e55",
+      "bin_lmin": "97c0cb892e0dea7a8a1ba01eaeb30c75c1d8014054d4b8520c5c4b04bdafc5ac",
+      "bin_lmax": "2a0bb2b3ddbe6f0e3e99d4bb6729824936b4f8f3707cdf088e931464c66c43ac",
+      "Rq_hat": "3c7a41f472e13243084a93f898736e395507a85065ab830bc2335af0242dd727",
+      "dnames": "afd321c11675482987c39c5a4ae5d11652eec04a64275b2acbb76c6b782570db",
+      "criterion_gauss_mat": "0a55f9312da34bc606c17f7f38ffeda09c80ea2054f603c5770aa0390a176dee"
+     }
+    },
+    "commander_dx12_v3_2_29": {
+     "label": "Planck 2018 low-ell TT",
+     "path": "data/extracted/baseline/plc_3.0/low_l/commander/commander_dx12_v3_2_29.clik",
+     "mdb": {
+      "free_calib": "A_planck",
+      "external_dir": ".",
+      "delta_l": 1000,
+      "lmin": 2,
+      "lmax": 29,
+      "version": 3,
+      "lkl_type": "gibbs_gauss",
+      "pipeid": "b13c8fda-1837-41b5-ae2d-78d6b723fcf1",
+      "unit": 1
+     },
+     "spectra": [
+      "TT"
+     ],
+     "N1": 28,
+     "N2": 28,
+     "N1_per_spectrum": {
+      "TT": 28
+     },
+     "N2_per_spectrum": {
+      "TT": 28
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 2,
+       "lmax": 29
+      }
+     },
+     "N3_fsky1": 896.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 896.0
+     },
+     "N4": null,
+     "N4_over_N1": null,
+     "note": "gibbs_gauss: a Gaussianised Blackwell-Rao likelihood in the TT multipoles"
+    },
+    "simall_100x143_offlike5_EE_Aplanck_B": {
+     "label": "Planck 2018 low-ell EE",
+     "path": "data/extracted/baseline/plc_3.0/low_l/simall/simall_100x143_offlike5_EE_Aplanck_B.clik",
+     "mdb": {
+      "free_calib": "A_planck",
+      "lmin": 2,
+      "nell": 28,
+      "nstepsEE": 3000,
+      "lmax": 29,
+      "stepEE": 0.0001,
+      "lkl_type": "simall",
+      "pipeid": "simall_EE_BB_TE",
+      "unit": 1
+     },
+     "spectra": [
+      "EE"
+     ],
+     "N1": 28,
+     "N2": 28,
+     "N1_per_spectrum": {
+      "EE": 28
+     },
+     "N2_per_spectrum": {
+      "EE": 28
+     },
+     "ell_range_per_spectrum": {
+      "EE": {
+       "lmin": 2,
+       "lmax": 29
+      }
+     },
+     "N3_fsky1": 896.0,
+     "N3_fsky1_per_spectrum": {
+      "EE": 896.0
+     },
+     "N4": null,
+     "N4_over_N1": null,
+     "note": "simall: a per-multipole likelihood tabulated on a grid in C_l^EE (nstepsEE = 3000)"
+    },
+    "lensing_smicadx12_consext8": {
+     "label": "Planck 2018 lensing",
+     "path": "data/extracted/baseline/plc_3.0/lensing/smicadx12_Dec5_ftl_mv2_ndclpp_p_teb_consext8.clik_lensing",
+     "mdb": {
+      "nbins": 9,
+      "itype": 4,
+      "has_calib": 1,
+      "renorm": 1,
+      "ren1": 1,
+      "lmax": 2500
+     },
+     "spectrum": "phiphi",
+     "N1": 9,
+     "N2": 9,
+     "N1_per_spectrum": {
+      "phiphi": 9
+     },
+     "N2_per_spectrum": {
+      "phiphi": 9
+     },
+     "bin_edges": [
+      [
+       8,
+       40
+      ],
+      [
+       41,
+       84
+      ],
+      [
+       85,
+       129
+      ],
+      [
+       130,
+       174
+      ],
+      [
+       175,
+       219
+      ],
+      [
+       220,
+       264
+      ],
+      [
+       265,
+       309
+      ],
+      [
+       310,
+       354
+      ],
+      [
+       355,
+       400
+      ]
+     ],
+     "ell_range_per_spectrum": {
+      "phiphi": {
+       "lmin": 8,
+       "lmax": 400
+      }
+     },
+     "N3_fsky1": 160737.0,
+     "N3_fsky1_per_spectrum": {
+      "phiphi": 160737.0
+     },
+     "N4": 8.804753719103562,
+     "N4_over_N1": 0.9783059687892847,
+     "binning_rows_per_bin": 2501,
+     "files_sha256": {
+      "bins": "901417c6a19089105aabce2f07751b0d82cc628c34c50d5acae5f8c585a762e2",
+      "siginv": "adfe0b9fe8bc2f4dd87bbc671e5fe5de247c0d8db47db532a3d8994a8a263015"
+     }
+    }
+   },
+   "label": "demonstrated",
+   "totals": {
+    "N1": 2354,
+    "N2": 678,
+    "N3_fsky1": 14430928.0,
+    "N1_unbinned_per_cross_spectrum": 22930,
+    "N2_unbinned_coadded": 6478,
+    "N4_partial": 1067.1929538716522,
+    "N4_components_without_a_covariance": [
+     "commander_dx12_v3_2_29",
+     "simall_100x143_offlike5_EE_Aplanck_B"
+    ],
+    "N1_of_components_with_N4": 2298,
+    "N4": null,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 793,
+     "EE": 790,
+     "TE": 762,
+     "phiphi": 9
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 6295077.0,
+     "EE": 3988005.0,
+     "TE": 3987109.0,
+     "phiphi": 160737.0
+    }
+   }
+  },
+  "Planck 2018 (PR3) high-ell TT only, for comparison": {
+   "combination": "plik_rd12_HM_v22_TT alone; NOT the baseline, computed only so that the 2015 TT row and the 2018 row can be compared at the same data content",
+   "components": {
+    "plik_rd12_HM_v22_TT": {
+     "label": "Planck 2018 high-ell TT",
+     "path": "data/extracted/baseline/plc_3.0/hi_l/plik/plik_rd12_HM_v22_TT.clik",
+     "mdb": {
+      "nbins": 215,
+      "n_component": 11,
+      "lmin": 30,
+      "m_channel_T": 3,
+      "m_channel_P": 0,
+      "lmax": 2508,
+      "criterion": "gauss",
+      "lkl_type": "smica",
+      "unit": 1
+     },
+     "channels": [
+      "100T",
+      "143T",
+      "217T"
+     ],
+     "n_bins_stored_nbins": 215,
+     "n_multipole_bins_nq": 215,
+     "N1": 765,
+     "N1_per_spectrum": {
+      "TT": 765
+     },
+     "N2": 215,
+     "N2_per_spectrum": {
+      "TT": 215
+     },
+     "ell_range_per_cross_spectrum": {
+      "TT 100Tx100T": {
+       "lmin": 30,
+       "lmax": 1197,
+       "bandpowers": 136
+      },
+      "TT 143Tx143T": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TT 143Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      },
+      "TT 217Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      }
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 30,
+       "lmax": 2508
+      }
+     },
+     "N3_fsky1": 6294181.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 6294181.0
+     },
+     "N1_unbinned_per_cross_spectrum": 8093,
+     "N2_unbinned_coadded": 2479,
+     "N2_unbinned_coadded_per_spectrum": {
+      "TT": 2479
+     },
+     "N4": 269.78399726093295,
+     "N4_over_N1": 0.35265881994893195,
+     "layout_check": {
+      "mean |corr| within a bin": 0.027317097311771173,
+      "mean |corr| across bins": 0.003283929501889973
+     },
+     "files_sha256": {
+      "wq": "9273f776750c1a0df161574cbef78436d57628d03e4b9af078da59d89905e35f",
+      "criterion_gauss_mask": "5dac12b39b4fff006a1a4ebbff5f8cda1c839c5b96c93de81ccd1f6b868b8aab",
+      "criterion_gauss_ordering": "f360a7b11d4e24ddbcaaab0a8460fc009022b61562b1bc00d7943dec93d6b544",
+      "bin_lmin": "ad5555fd55b7008f30feeb0bd396abe5423b40c0a41f395eb759beed0ef1860c",
+      "bin_lmax": "7e3b4ecf4935af7cf11ee530771b4a499975501a60419b7de0a2011c601cd23d",
+      "Rq_hat": "befa4f819c3fcd0fbf8bd638e25cfb35524c43fe99d0ee9fb04b2b37d28642e4",
+      "dnames": "3570983617c7e0f1f240c7629c6a501e43503d0223f8c360ebb51abbd4e9bcb0",
+      "criterion_gauss_mat": "c1e34ba06a6ff7f1e41373c2d83a5521aaf9d6af0b52357f5ea848b8c1a402b4"
+     }
+    }
+   },
+   "label": "demonstrated",
+   "totals": {
+    "N1": 765,
+    "N2": 215,
+    "N3_fsky1": 6294181.0,
+    "N1_unbinned_per_cross_spectrum": 8093,
+    "N2_unbinned_coadded": 2479,
+    "N4_partial": 269.78399726093295,
+    "N4_components_without_a_covariance": [],
+    "N1_of_components_with_N4": 765,
+    "N4": 269.78399726093295,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 765
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 6294181.0
+    }
+   }
+  },
+  "Planck 2015 (PR2)": {
+   "combination": "PlanckTT+lowTEB (base_plikHM_TT_lowTEB)",
+   "combination_source": "Planck 2015 XI states that lowTEB is a single joint pixel-based likelihood in temperature and polarization for l <= 29; the PR2 chains were not retrievable, so this is read from the release's paper and its shipped clik package, not from a run configuration",
+   "components": {
+    "plik_dx11dr2_HM_v18_TT": {
+     "label": "Planck 2015 high-ell TT",
+     "path": "data/extracted/baseline_R2/plc_2.0/hi_l/plik/plik_dx11dr2_HM_v18_TT.clik",
+     "mdb": {
+      "nbins": 215,
+      "n_component": 9,
+      "lmin": 30,
+      "m_channel_T": 3,
+      "m_channel_P": 0,
+      "lmax": 2508,
+      "criterion": "gauss",
+      "lkl_type": "smica",
+      "unit": 1
+     },
+     "channels": [
+      "100T",
+      "143T",
+      "217T"
+     ],
+     "n_bins_stored_nbins": 215,
+     "n_multipole_bins_nq": 215,
+     "N1": 765,
+     "N1_per_spectrum": {
+      "TT": 765
+     },
+     "N2": 215,
+     "N2_per_spectrum": {
+      "TT": 215
+     },
+     "ell_range_per_cross_spectrum": {
+      "TT 100Tx100T": {
+       "lmin": 30,
+       "lmax": 1197,
+       "bandpowers": 136
+      },
+      "TT 143Tx143T": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TT 143Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      },
+      "TT 217Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      }
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 30,
+       "lmax": 2508
+      }
+     },
+     "N3_fsky1": 6294181.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 6294181.0
+     },
+     "N1_unbinned_per_cross_spectrum": 8093,
+     "N2_unbinned_coadded": 2479,
+     "N2_unbinned_coadded_per_spectrum": {
+      "TT": 2479
+     },
+     "N4": 268.1161153496425,
+     "N4_over_N1": 0.3504785821563954,
+     "layout_check": {
+      "mean |corr| within a bin": 0.027248712829550128,
+      "mean |corr| across bins": 0.003309650116574227
+     },
+     "files_sha256": {
+      "wq": "9273f776750c1a0df161574cbef78436d57628d03e4b9af078da59d89905e35f",
+      "criterion_gauss_mask": "5dac12b39b4fff006a1a4ebbff5f8cda1c839c5b96c93de81ccd1f6b868b8aab",
+      "criterion_gauss_ordering": "f360a7b11d4e24ddbcaaab0a8460fc009022b61562b1bc00d7943dec93d6b544",
+      "bin_lmin": "ad5555fd55b7008f30feeb0bd396abe5423b40c0a41f395eb759beed0ef1860c",
+      "bin_lmax": "7e3b4ecf4935af7cf11ee530771b4a499975501a60419b7de0a2011c601cd23d",
+      "Rq_hat": "f28621d1dee2f7e25c137f4e4930974255abce18ea73bc5b07532c58054dbcb3",
+      "dnames": "3570983617c7e0f1f240c7629c6a501e43503d0223f8c360ebb51abbd4e9bcb0",
+      "criterion_gauss_mat": "40b7ae41d5691a47bfc615b794f24b1ffedc3e06b6bdb0eee5fed7bee7e6f069"
+     }
+    },
+    "lowl_SMW_70_dx11d_2014_10_03_v5c_Ap": {
+     "label": "Planck 2015 low-ell TEB",
+     "path": "data/extracted/baseline_R2/plc_2.0/low_l/bflike/lowl_SMW_70_dx11d_2014_10_03_v5c_Ap.clik",
+     "mdb": {
+      "free_calib": "A_planck",
+      "lkl_type": "bflike_smw",
+      "lmax": 29,
+      "external_dir": ".",
+      "lmin": 2,
+      "unit": 1
+     },
+     "spectra": [
+      "TT",
+      "TE",
+      "EE",
+      "BB"
+     ],
+     "N1": 112,
+     "N2": 112,
+     "N1_per_spectrum": {
+      "TT": 28,
+      "TE": 28,
+      "EE": 28,
+      "BB": 28
+     },
+     "N2_per_spectrum": {
+      "TT": 28,
+      "TE": 28,
+      "EE": 28,
+      "BB": 28
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 2,
+       "lmax": 29
+      },
+      "TE": {
+       "lmin": 2,
+       "lmax": 29
+      },
+      "EE": {
+       "lmin": 2,
+       "lmax": 29
+      },
+      "BB": {
+       "lmin": 2,
+       "lmax": 29
+      }
+     },
+     "N3_fsky1": 3584.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 896.0,
+      "TE": 896.0,
+      "EE": 896.0,
+      "BB": 896.0
+     },
+     "N4": null,
+     "N4_over_N1": null,
+     "note": "bflike_smw: a pixel-based T,Q,U likelihood; the four spectra it constrains are counted as (spectrum, multipole) pairs under ASSUMPTIONS A33"
+    }
+   },
+   "label": "indicated",
+   "totals": {
+    "N1": 877,
+    "N2": 327,
+    "N3_fsky1": 6297765.0,
+    "N1_unbinned_per_cross_spectrum": 8205,
+    "N2_unbinned_coadded": 2591,
+    "N4_partial": 268.1161153496425,
+    "N4_components_without_a_covariance": [
+     "lowl_SMW_70_dx11d_2014_10_03_v5c_Ap"
+    ],
+    "N1_of_components_with_N4": 765,
+    "N4": null,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 793,
+     "TE": 28,
+     "EE": 28,
+     "BB": 28
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 6295077.0,
+     "TE": 896.0,
+     "EE": 896.0,
+     "BB": 896.0
+    }
+   }
+  },
+  "Planck 2015 (PR2) high-ell TT,TE,EE, for comparison": {
+   "combination": "plik_dx11dr2_HM_v18_TTTEEE alone; NOT the 2015 baseline",
+   "components": {
+    "plik_dx11dr2_HM_v18_TTTEEE": {
+     "label": "Planck 2015 high-ell TT,TE,EE",
+     "path": "data/extracted/baseline_R2/plc_2.0/hi_l/plik/plik_dx11dr2_HM_v18_TTTEEE.clik",
+     "mdb": {
+      "nbins": 645,
+      "n_component": 13,
+      "lmin": 30,
+      "m_channel_T": 3,
+      "m_channel_P": 3,
+      "lmax": 2508,
+      "criterion": "gauss",
+      "lkl_type": "smica",
+      "unit": 1
+     },
+     "channels": [
+      "100T",
+      "143T",
+      "217T",
+      "100P",
+      "143P",
+      "217P"
+     ],
+     "n_bins_stored_nbins": 645,
+     "n_multipole_bins_nq": 215,
+     "N1": 2289,
+     "N1_per_spectrum": {
+      "TT": 765,
+      "EE": 762,
+      "TE": 762
+     },
+     "N2": 613,
+     "N2_per_spectrum": {
+      "TT": 215,
+      "EE": 199,
+      "TE": 199
+     },
+     "ell_range_per_cross_spectrum": {
+      "EE 100Px100P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "EE 100Px143P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "EE 100Px217P": {
+       "lmin": 505,
+       "lmax": 999,
+       "bandpowers": 55
+      },
+      "EE 143Px143P": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "EE 143Px217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "EE 217Px217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TE 100Tx100P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "TE 100Tx143P": {
+       "lmin": 30,
+       "lmax": 999,
+       "bandpowers": 114
+      },
+      "TE 100Tx217P": {
+       "lmin": 505,
+       "lmax": 999,
+       "bandpowers": 55
+      },
+      "TE 143Tx143P": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TE 143Tx217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TE 217Tx217P": {
+       "lmin": 505,
+       "lmax": 1996,
+       "bandpowers": 140
+      },
+      "TT 100Tx100T": {
+       "lmin": 30,
+       "lmax": 1197,
+       "bandpowers": 136
+      },
+      "TT 143Tx143T": {
+       "lmin": 30,
+       "lmax": 1996,
+       "bandpowers": 199
+      },
+      "TT 143Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      },
+      "TT 217Tx217T": {
+       "lmin": 30,
+       "lmax": 2508,
+       "bandpowers": 215
+      }
+     },
+     "ell_range_per_spectrum": {
+      "EE": {
+       "lmin": 30,
+       "lmax": 1996
+      },
+      "TE": {
+       "lmin": 30,
+       "lmax": 1996
+      },
+      "TT": {
+       "lmin": 30,
+       "lmax": 2508
+      }
+     },
+     "N3_fsky1": 14268399.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 6294181.0,
+      "EE": 3987109.0,
+      "TE": 3987109.0
+     },
+     "N1_unbinned_per_cross_spectrum": 22865,
+     "N2_unbinned_coadded": 6413,
+     "N2_unbinned_coadded_per_spectrum": {
+      "TT": 2479,
+      "EE": 1967,
+      "TE": 1967
+     },
+     "N4": 1059.6853025802247,
+     "N4_over_N1": 0.46294683380525326,
+     "layout_check": {
+      "mean |corr| within a bin": 0.007700147394608889,
+      "mean |corr| across bins": 0.0010130199716742259
+     },
+     "files_sha256": {
+      "wq": "9273f776750c1a0df161574cbef78436d57628d03e4b9af078da59d89905e35f",
+      "criterion_gauss_mask": "499683fd567d223f17ab51a9eb0cb72e4b8c1fa8f27d87ccd26a5cbd869defc7",
+      "criterion_gauss_ordering": "9c9feefa2d7539942dd75199204d102b374479355792a8d40a33597419ca2e55",
+      "bin_lmin": "97c0cb892e0dea7a8a1ba01eaeb30c75c1d8014054d4b8520c5c4b04bdafc5ac",
+      "bin_lmax": "2a0bb2b3ddbe6f0e3e99d4bb6729824936b4f8f3707cdf088e931464c66c43ac",
+      "Rq_hat": "1d5fb97d0bf017f4e7907b566eb9611c340debac0837fe92f12cbce19f691356",
+      "dnames": "afd321c11675482987c39c5a4ae5d11652eec04a64275b2acbb76c6b782570db",
+      "criterion_gauss_mat": "eba5a8b6f01c8c92ae86af6292dbb19c1c277788ba87b172e0293cb51d2aa6bb"
+     }
+    }
+   },
+   "label": "demonstrated",
+   "totals": {
+    "N1": 2289,
+    "N2": 613,
+    "N3_fsky1": 14268399.0,
+    "N1_unbinned_per_cross_spectrum": 22865,
+    "N2_unbinned_coadded": 6413,
+    "N4_partial": 1059.6853025802247,
+    "N4_components_without_a_covariance": [],
+    "N1_of_components_with_N4": 2289,
+    "N4": 1059.6853025802247,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 765,
+     "EE": 762,
+     "TE": 762
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 6294181.0,
+     "EE": 3987109.0,
+     "TE": 3987109.0
+    }
+   }
+  },
+  "Planck 2015 (PR2) alternative low-ell reading": {
+   "combination": "commander_rc2_v1.1_l2_29_B alone (the 'lowT' reading)",
+   "components": {
+    "commander_rc2_v1.1_l2_29_B": {
+     "label": "Planck 2015 low-ell TT",
+     "path": "data/extracted/baseline_R2/plc_2.0/low_l/commander/commander_rc2_v1.1_l2_29_B.clik",
+     "mdb": {
+      "free_calib": "A_planck",
+      "external_dir": ".",
+      "delta_l": 29,
+      "lmin": 2,
+      "lmax": 29,
+      "lkl_type": "gibbs_gauss",
+      "pipeid": "1478fb2d-28fa-49ac-a8ae-677dbdc3600a",
+      "unit": 1
+     },
+     "spectra": [
+      "TT"
+     ],
+     "N1": 28,
+     "N2": 28,
+     "N1_per_spectrum": {
+      "TT": 28
+     },
+     "N2_per_spectrum": {
+      "TT": 28
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 2,
+       "lmax": 29
+      }
+     },
+     "N3_fsky1": 896.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 896.0
+     },
+     "N4": null,
+     "N4_over_N1": null,
+     "note": "given so that the effect of the lowTEB-versus-lowT reading on N is visible"
+    }
+   },
+   "label": "demonstrated",
+   "totals": {
+    "N1": 28,
+    "N2": 28,
+    "N3_fsky1": 896.0,
+    "N1_unbinned_per_cross_spectrum": 28,
+    "N2_unbinned_coadded": 28,
+    "N4_partial": 0.0,
+    "N4_components_without_a_covariance": [
+     "commander_rc2_v1.1_l2_29_B"
+    ],
+    "N1_of_components_with_N4": 0,
+    "N4": null,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 28
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 896.0
+    }
+   }
+  },
+  "Planck 2013 (PR1)": {
+   "combination": "Planck+WP (base_planck_lowl_lowLike): CAMspec v6.2TN + commander_v4.1_lm49 + lowlike_v22",
+   "combination_source": "the run's own .inputparams: use_CAMspec = T with likefile = %DATASETDIR%camspec/like_v6.2TNdust, clik_data_commander = commander_v4.1_lm49.cldf.clik, clik_data_lowlike = lowlike_v22.cldf.clik",
+   "label": "indicated",
+   "why_not_demonstrated": "COM_Data_Likelihood-CAMspec_R1.10.tar.gz and the PR1 commander/lowlike data products could not be retrieved from the PLA (see DISCREPANCIES D19). The multipole ranges are therefore read from Planck 2013 XV Table 4 and from the README of COM_Code_Likelihood-v1.0_R1.10.tar.gz, i.e. from the release's own documentation rather than from the likelihood file. Every N for this vintage is labelled `indicated` for that reason and for no other.",
+   "components": {
+    "CAMspec_v6.2TN": {
+     "label": "Planck 2013 high-ell TT, unbinned, four cross-spectra",
+     "source": "Planck 2013 XV Table 4 (arXiv:1303.5075, PDF p. 12)",
+     "ell_range_per_cross_spectrum": {
+      "100x100": {
+       "lmin": 50,
+       "lmax": 1200,
+       "multipoles": 1151
+      },
+      "143x143": {
+       "lmin": 50,
+       "lmax": 2000,
+       "multipoles": 1951
+      },
+      "143x217": {
+       "lmin": 500,
+       "lmax": 2500,
+       "multipoles": 2001
+      },
+      "217x217": {
+       "lmin": 500,
+       "lmax": 2500,
+       "multipoles": 2001
+      }
+     },
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 50,
+       "lmax": 2500
+      }
+     },
+     "N1": 7104,
+     "N1_per_spectrum": {
+      "TT": 7104
+     },
+     "N2": 2451,
+     "N2_per_spectrum": {
+      "TT": 2451
+     },
+     "N3_fsky1": 6252501.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 6252501.0
+     },
+     "N4": null,
+     "N4_note": "the CAMspec covariance is in the unretrieved data product"
+    },
+    "commander_v4.1_lm49": {
+     "label": "Planck 2013 low-ell TT",
+     "source": "README of COM_Code_Likelihood-v1.0_R1.10.tar.gz: TT, lmax 49",
+     "ell_range_per_spectrum": {
+      "TT": {
+       "lmin": 2,
+       "lmax": 49
+      }
+     },
+     "N1": 48,
+     "N2": 48,
+     "N1_per_spectrum": {
+      "TT": 48
+     },
+     "N2_per_spectrum": {
+      "TT": 48
+     },
+     "N3_fsky1": 2496.0,
+     "N3_fsky1_per_spectrum": {
+      "TT": 2496.0
+     },
+     "N4": null
+    },
+    "lowlike_v22": {
+     "label": "Planck 2013 low-ell polarization -- the WMAP9 polarization likelihood carried inside the Planck release",
+     "source": "README of COM_Code_Likelihood-v1.0_R1.10.tar.gz: TE, EE, BB, lmax 32; 'It uses wmap9 data and code'",
+     "ell_range_per_spectrum": {
+      "TE": {
+       "lmin": 2,
+       "lmax": 32
+      },
+      "EE": {
+       "lmin": 2,
+       "lmax": 32
+      },
+      "BB": {
+       "lmin": 2,
+       "lmax": 32
+      }
+     },
+     "N1": 93,
+     "N2": 93,
+     "N1_per_spectrum": {
+      "TE": 31,
+      "EE": 31,
+      "BB": 31
+     },
+     "N2_per_spectrum": {
+      "TE": 31,
+      "EE": 31,
+      "BB": 31
+     },
+     "N3_fsky1": 3255.0,
+     "N3_fsky1_per_spectrum": {
+      "TE": 1085.0,
+      "EE": 1085.0,
+      "BB": 1085.0
+     },
+     "N4": null
+    }
+   },
+   "totals": {
+    "N1": 7245,
+    "N2": 2592,
+    "N3_fsky1": 6258252.0,
+    "N1_unbinned_per_cross_spectrum": 7245,
+    "N2_unbinned_coadded": 2592,
+    "N4_partial": 0.0,
+    "N4_components_without_a_covariance": [
+     "CAMspec_v6.2TN",
+     "commander_v4.1_lm49",
+     "lowlike_v22"
+    ],
+    "N1_of_components_with_N4": 0,
+    "N4": null,
+    "N4_note": "N4_partial covers only the components whose covariance is in a shipped file; the components listed in N4_components_without_a_covariance are not in it",
+    "N1_per_spectrum": {
+     "TT": 7152,
+     "TE": 31,
+     "EE": 31,
+     "BB": 31
+    },
+    "N3_fsky1_per_spectrum": {
+     "TT": 6254997.0,
+     "TE": 1085.0,
+     "EE": 1085.0,
+     "BB": 1085.0
+    }
+   }
+  }
+ },
+ "wmap": {
+  "WMAP 1-year (2003)": {
+   "label": "demonstrated",
+   "options_file": "data/extracted/wmap/wmap1_likelihood/likelihood/compute_likelihood.F",
+   "options": {
+    "ttmin": 2,
+    "ttmax": 900,
+    "temin": 2,
+    "temax": 450,
+    "use_lowl_TT": false,
+    "use_lowl_pol": false
+   },
+   "source": "compute_likelihood.F: tarrsiz = 900 with the TT sum from l = 2; d_mapte_ltot = 450 in both TE routines. The 1-year code has no separate low-ell pixel likelihood, so there is no boundary and no EE or BB term.",
+   "ell_range_per_spectrum": {
+    "TT": {
+     "lmin": 2,
+     "lmax": 900
+    },
+    "TE": {
+     "lmin": 2,
+     "lmax": 450
+    }
+   },
+   "N1": 1348,
+   "N2": 1348,
+   "N1_per_spectrum": {
+    "TT": 899,
+    "TE": 449
+   },
+   "N1_TT_TE_only": 1348,
+   "N3_fsky1": 1015194.0,
+   "N3_fsky1_per_spectrum": {
+    "TT": 811797.0,
+    "TE": 203397.0
+   },
+   "N4": null,
+   "published_cross_check": "Spergel et al. 2003 Table 1 (PDF p. 6) reports chi2_eff/nu = 1431/1342 for the WMAP-only fit; 1348 - 6 = 1342, so the paper's own degrees of freedom agree with N1 = 1348 and P = 6 to the unit.",
+   "f_sky_from_shipped_data": {
+    "TT": {
+     "rows_in_file": 899,
+     "ell_first_in_file": 2,
+     "ell_last_in_file": 900,
+     "f_sky_min": 0.7456141,
+     "f_sky_max": 0.85,
+     "N3_with_stated_fsky": 619658.0318866,
+     "N3_with_stated_fsky_squared": 473821.2439933422
+    }
+   },
+   "files_sha256": {
+    "tt_diag.dat": "25bcdea5dc9f47cd2df04f9fc17fbf9760ef9bf510cf63616fc1b4cea485232f"
+   }
+  },
+  "WMAP 3-year (2006)": {
+   "label": "demonstrated",
+   "options_file": "data/extracted/wmap/wmap3_likelihood_sw_v2p2p2/wmap_likelihoodcode_v2p2p2/WMAP_3yr_options.F90",
+   "options": {
+    "ttmax": 1000,
+    "ttmin": 2,
+    "temax": 450,
+    "temin": 2,
+    "lowl_max": 30,
+    "use_lowl_TT": true,
+    "use_lowl_pol": true,
+    "use_TT": true,
+    "use_TE": true,
+    "use_TT_beam_ptsrc": true
+   },
+   "likelihood_source_facts": {
+    "tt_hi_l_start_is_lowl_max_plus_1": true,
+    "te_hi_l_start": 24,
+    "tt_sum_guarded_by_hi_l_start": true,
+    "te_sum_guarded_by_hi_l_start": true,
+    "lowl_pol_lmax": 23
+   },
+   "ell_range_per_spectrum": {
+    "TT": {
+     "lmin": 2,
+     "lmax": 1000
+    },
+    "TE": {
+     "lmin": 2,
+     "lmax": 450
+    },
+    "EE": {
+     "lmin": 2,
+     "lmax": 23
+    },
+    "BB": {
+     "lmin": 2,
+     "lmax": 23
+    }
+   },
+   "N1": 1492,
+   "N1_per_spectrum": {
+    "TT": 999,
+    "TE": 449,
+    "EE": 22,
+    "BB": 22
+   },
+   "N1_TT_TE_only": 1448,
+   "N2": 1492,
+   "N2_note": "the released WMAP likelihood works on one coadded spectrum per type, so there are no frequency cross-spectra to deduplicate and N2 = N1",
+   "N3_fsky1": 1206538.0,
+   "N3_fsky1_per_spectrum": {
+    "TT": 1001997.0,
+    "TE": 203397.0,
+    "EE": 572.0,
+    "BB": 572.0
+   },
+   "N4": null,
+   "N4_note": "the MASTER Fisher matrix is rebuilt from the model spectrum at every likelihood call (WMAP_*_likelihood.F90, the tttt/tete/ttte arrays), so no bandpower covariance exists in a shipped file to reduce; not reproducible without running the code",
+   "f_sky_from_shipped_data": {},
+   "files_sha256": {}
+  },
+  "WMAP 5-year (2008)": {
+   "label": "demonstrated",
+   "options_file": "data/extracted/wmap/wmap5_likelihood_sw_v3p2/likelihood_v3/WMAP_5yr_options.F90",
+   "options": {
+    "ttmax": 1000,
+    "ttmin": 2,
+    "temax": 450,
+    "temin": 2,
+    "lowl_max": 32,
+    "use_lowl_TT": true,
+    "use_lowl_pol": true,
+    "use_TT": true,
+    "use_TE": true,
+    "use_gibbs": true,
+    "use_TT_beam_ptsrc": true
+   },
+   "likelihood_source_facts": {
+    "tt_hi_l_start_is_lowl_max_plus_1": true,
+    "te_hi_l_start": 24,
+    "tt_sum_guarded_by_hi_l_start": true,
+    "te_sum_guarded_by_hi_l_start": true,
+    "lowl_pol_lmax": 23
+   },
+   "ell_range_per_spectrum": {
+    "TT": {
+     "lmin": 2,
+     "lmax": 1000
+    },
+    "TE": {
+     "lmin": 2,
+     "lmax": 450
+    },
+    "EE": {
+     "lmin": 2,
+     "lmax": 23
+    },
+    "BB": {
+     "lmin": 2,
+     "lmax": 23
+    }
+   },
+   "N1": 1492,
+   "N1_per_spectrum": {
+    "TT": 999,
+    "TE": 449,
+    "EE": 22,
+    "BB": 22
+   },
+   "N1_TT_TE_only": 1448,
+   "N2": 1492,
+   "N2_note": "the released WMAP likelihood works on one coadded spectrum per type, so there are no frequency cross-spectra to deduplicate and N2 = N1",
+   "N3_fsky1": 1206538.0,
+   "N3_fsky1_per_spectrum": {
+    "TT": 1001997.0,
+    "TE": 203397.0,
+    "EE": 572.0,
+    "BB": 572.0
+   },
+   "N4": null,
+   "N4_note": "the MASTER Fisher matrix is rebuilt from the model spectrum at every likelihood call (WMAP_*_likelihood.F90, the tttt/tete/ttte arrays), so no bandpower covariance exists in a shipped file to reduce; not reproducible without running the code",
+   "f_sky_from_shipped_data": {},
+   "files_sha256": {}
+  },
+  "WMAP 7-year (2011)": {
+   "label": "demonstrated",
+   "options_file": "data/extracted/wmap/wmap7_likelihood_sw_v4p1/likelihood_v4p1/WMAP_7yr_options.F90",
+   "options": {
+    "ttmax": 1200,
+    "ttmin": 2,
+    "temax": 800,
+    "temin": 2,
+    "lowl_max": 32,
+    "use_lowl_TT": true,
+    "use_lowl_pol": true,
+    "use_TT": true,
+    "use_TE": true,
+    "use_gibbs": true,
+    "use_TT_beam_ptsrc": true
+   },
+   "likelihood_source_facts": {
+    "tt_hi_l_start_is_lowl_max_plus_1": true,
+    "te_hi_l_start": 24,
+    "tt_sum_guarded_by_hi_l_start": true,
+    "te_sum_guarded_by_hi_l_start": true,
+    "lowl_pol_lmax": 23
+   },
+   "ell_range_per_spectrum": {
+    "TT": {
+     "lmin": 2,
+     "lmax": 1200
+    },
+    "TE": {
+     "lmin": 2,
+     "lmax": 800
+    },
+    "EE": {
+     "lmin": 2,
+     "lmax": 23
+    },
+    "BB": {
+     "lmin": 2,
+     "lmax": 23
+    }
+   },
+   "N1": 2042,
+   "N1_per_spectrum": {
+    "TT": 1199,
+    "TE": 799,
+    "EE": 22,
+    "BB": 22
+   },
+   "N1_TT_TE_only": 1998,
+   "N2": 2042,
+   "N2_note": "the released WMAP likelihood works on one coadded spectrum per type, so there are no frequency cross-spectra to deduplicate and N2 = N1",
+   "N3_fsky1": 2085138.0,
+   "N3_fsky1_per_spectrum": {
+    "TT": 1442397.0,
+    "TE": 641597.0,
+    "EE": 572.0,
+    "BB": 572.0
+   },
+   "N4": null,
+   "N4_note": "the MASTER Fisher matrix is rebuilt from the model spectrum at every likelihood call (WMAP_*_likelihood.F90, the tttt/tete/ttte arrays), so no bandpower covariance exists in a shipped file to reduce; not reproducible without running the code",
+   "f_sky_from_shipped_data": {},
+   "files_sha256": {}
+  },
+  "WMAP 9-year (2013)": {
+   "label": "demonstrated",
+   "options_file": "data/extracted/wmap/wmap9_likelihood_full_v5/wmap_likelihood_v5/WMAP_9yr_options.F90",
+   "options": {
+    "ttmax": 1200,
+    "ttmin": 2,
+    "temax": 800,
+    "temin": 2,
+    "lowl_max": 32,
+    "use_lowl_TT": true,
+    "use_lowl_pol": true,
+    "use_TT": true,
+    "use_TE": true,
+    "use_gibbs": true,
+    "use_TT_beam_ptsrc": true
+   },
+   "likelihood_source_facts": {
+    "tt_hi_l_start_is_lowl_max_plus_1": true,
+    "te_hi_l_start": 24,
+    "tt_sum_guarded_by_hi_l_start": true,
+    "te_sum_guarded_by_hi_l_start": true,
+    "lowl_pol_lmax": 23
+   },
+   "ell_range_per_spectrum": {
+    "TT": {
+     "lmin": 2,
+     "lmax": 1200
+    },
+    "TE": {
+     "lmin": 2,
+     "lmax": 800
+    },
+    "EE": {
+     "lmin": 2,
+     "lmax": 23
+    },
+    "BB": {
+     "lmin": 2,
+     "lmax": 23
+    }
+   },
+   "N1": 2042,
+   "N1_per_spectrum": {
+    "TT": 1199,
+    "TE": 799,
+    "EE": 22,
+    "BB": 22
+   },
+   "N1_TT_TE_only": 1998,
+   "N2": 2042,
+   "N2_note": "the released WMAP likelihood works on one coadded spectrum per type, so there are no frequency cross-spectra to deduplicate and N2 = N1",
+   "N3_fsky1": 2085138.0,
+   "N3_fsky1_per_spectrum": {
+    "TT": 1442397.0,
+    "TE": 641597.0,
+    "EE": 572.0,
+    "BB": 572.0
+   },
+   "N4": null,
+   "N4_note": "the MASTER Fisher matrix is rebuilt from the model spectrum at every likelihood call (WMAP_*_likelihood.F90, the tttt/tete/ttte arrays), so no bandpower covariance exists in a shipped file to reduce; not reproducible without running the code",
+   "f_sky_from_shipped_data": {
+    "TT": {
+     "rows_in_file": 1199,
+     "ell_first_in_file": 2,
+     "ell_last_in_file": 1200,
+     "f_sky_min": 0.679017928272,
+     "f_sky_max": 0.989867794784,
+     "N3_with_stated_fsky": 1031914.8887571276,
+     "N3_with_stated_fsky_squared": 740150.9835895309
+    },
+    "TE": {
+     "rows_in_file": 799,
+     "ell_first_in_file": 2,
+     "ell_last_in_file": 800,
+     "f_sky_min": 0.6432783,
+     "f_sky_max": 0.6898392,
+     "N3_with_stated_fsky": 424412.0736624,
+     "N3_with_stated_fsky_squared": 281076.98392224865
+    }
+   },
+   "files_sha256": {
+    "wmap_likelihood_inputs_tt.p4v6.wmap9.kq85.cinv_v3.dat": "04d2ca3d2bc25b5005c31e510d434ad1c1acad35c1b4d000b262f3583931a3e0",
+    "wmap_likelihood_inputs_te.p5_final.dat": "b2572c8f94afbfbc3f9a485eb1db33483acdeee9876ca727372424e0a4b46d2a"
+   }
+  }
+ },
+ "published_cross_checks": [
+  {
+   "claim": "N1 for the Planck 2018 high-ell TT,TE,EE likelihood is 2289",
+   "computed": 2289,
+   "published": 2289,
+   "source": "Planck 2018 V (arXiv:1907.12875) Table 20, row 'TTTEEE, full, binned', column Ndof; multipole range 30-2508",
+   "verdict": "match"
+  },
+  {
+   "claim": "the same, split by spectrum: TT 765, TE 762, EE 762",
+   "computed": {
+    "TT": 765,
+    "EE": 762,
+    "TE": 762
+   },
+   "published": {
+    "TT": 765,
+    "TE": 762,
+    "EE": 762
+   },
+   "source": "Planck 2018 V Table 20, rows 'TT/TE/EE, full, binned'",
+   "verdict": "match"
+  },
+  {
+   "claim": "N2, the count deduplicated over frequency cross-spectra, is 613, made of TT 215, EE 199 and TE 199",
+   "computed": {
+    "TT": 215,
+    "EE": 199,
+    "TE": 199
+   },
+   "published": {
+    "TT": 215,
+    "EE": 199,
+    "TE": 199,
+    "total": 613
+   },
+   "source": "Planck 2018 V, Sect. 3.6 on the Plik lite CMB-only likelihood: 'this vector is composed of Nb = 613 CMB bandpowers, consisting of 215 data points describing TT, followed by 199 elements for the EE spectrum, and 199 for TE'",
+   "verdict": "match, and it settles what N2 is. The deduplicated count is not a construction of this analysis: it is the length of the collaboration's own CMB-only compressed data vector, which is shipped in the same package as plik_lite_v22_TTTEEE.clik"
+  },
+  {
+   "claim": "the unbinned coadded count is 2479 + 1967 + 1967 = 6413",
+   "computed": {
+    "TT": 2479,
+    "EE": 1967,
+    "TE": 1967
+   },
+   "published": {
+    "TT": 2479,
+    "TE": 1967,
+    "EE": 1967,
+    "TTTEEE": 6413
+   },
+   "source": "Planck 2018 V Table 20, rows 'coadded, unbinned'",
+   "verdict": "match"
+  },
+  {
+   "claim": "the multipole cuts recovered from criterion_gauss_mask reproduce the release's own table of cuts",
+   "computed": {
+    "EE 100Px100P": {
+     "lmin": 30,
+     "lmax": 999,
+     "bandpowers": 114
+    },
+    "EE 100Px143P": {
+     "lmin": 30,
+     "lmax": 999,
+     "bandpowers": 114
+    },
+    "EE 100Px217P": {
+     "lmin": 505,
+     "lmax": 999,
+     "bandpowers": 55
+    },
+    "EE 143Px143P": {
+     "lmin": 30,
+     "lmax": 1996,
+     "bandpowers": 199
+    },
+    "EE 143Px217P": {
+     "lmin": 505,
+     "lmax": 1996,
+     "bandpowers": 140
+    },
+    "EE 217Px217P": {
+     "lmin": 505,
+     "lmax": 1996,
+     "bandpowers": 140
+    },
+    "TE 100Tx100P": {
+     "lmin": 30,
+     "lmax": 999,
+     "bandpowers": 114
+    },
+    "TE 100Tx143P": {
+     "lmin": 30,
+     "lmax": 999,
+     "bandpowers": 114
+    },
+    "TE 100Tx217P": {
+     "lmin": 505,
+     "lmax": 999,
+     "bandpowers": 55
+    },
+    "TE 143Tx143P": {
+     "lmin": 30,
+     "lmax": 1996,
+     "bandpowers": 199
+    },
+    "TE 143Tx217P": {
+     "lmin": 505,
+     "lmax": 1996,
+     "bandpowers": 140
+    },
+    "TE 217Tx217P": {
+     "lmin": 505,
+     "lmax": 1996,
+     "bandpowers": 140
+    },
+    "TT 100Tx100T": {
+     "lmin": 30,
+     "lmax": 1197,
+     "bandpowers": 136
+    },
+    "TT 143Tx143T": {
+     "lmin": 30,
+     "lmax": 1996,
+     "bandpowers": 199
+    },
+    "TT 143Tx217T": {
+     "lmin": 30,
+     "lmax": 2508,
+     "bandpowers": 215
+    },
+    "TT 217Tx217T": {
+     "lmin": 30,
+     "lmax": 2508,
+     "bandpowers": 215
+    }
+   },
+   "published": "Planck 2018 V Table 13: TT 100x100 30-1197, 143x143 30-1996, 143x217 30-2508, 217x217 30-2508; TE and EE 100x100 30-999, 100x143 30-999, 100x217 505-999, 143x143 30-1996, 143x217 505-1996, 217x217 505-1996",
+   "source": "Planck 2018 V Table 13",
+   "verdict": "match on all sixteen cross-spectra"
+  },
+  {
+   "claim": "N1 for the WMAP 1-year likelihood is 1348",
+   "computed": 1348,
+   "published": "chi2_eff/nu = 1431/1342, and 1348 - 6 = 1342",
+   "source": "Spergel et al. 2003 (arXiv:astro-ph/0302209) Table 1, PDF p. 6",
+   "verdict": "match"
+  },
+  {
+   "claim": "N1 for the Planck 2018 low-ell TT likelihood is 28 (l = 2-29)",
+   "computed": 28,
+   "published": "28 in Planck 2018 VI, 27 in Planck 2018 V Table 20",
+   "source": "Planck 2018 VI (arXiv:1807.06209): 'temperature multipoles at l < 30 (chi2_eff = 23 for 28 data points)'; Planck 2018 V Table 20 gives Ndof = 27 for the same likelihood under a caption saying Ndof is the number of multipoles",
+   "verdict": "the shipped file gives lmin = 2 and lmax = 29, i.e. 28; the two papers of the release disagree with each other by one. See DISCREPANCIES D27"
+  }
+ ],
+ "robustness": {
+  "binning": {
+   "question": "plik is binned and CAMspec (2013) is not, so N1 for a Planck vintage depends on a choice the release made and not on the sky.",
+   "Planck 2018 high-ell, binned per cross-spectrum": 2289,
+   "Planck 2018 high-ell, unbinned per cross-spectrum": 22865,
+   "Planck 2018 high-ell, binned coadded": 613,
+   "Planck 2018 high-ell, unbinned coadded": 6413,
+   "Planck 2013 high-ell, unbinned per cross-spectrum": 7104,
+   "conclusion": "the four readings of the same 2018 high-ell data span a factor of 37. The comparison that is like for like against 2013 is unbinned per cross-spectrum against unbinned per cross-spectrum: 22865 in 2018 against 7104 in 2013, both temperature-and-polarization versus temperature only."
+  },
+  "BB_terms": {
+   "question": "the WMAP low-ell pixel likelihood and the Planck 2015 lowTEB and Planck 2013 lowlike likelihoods each constrain BB, which carries no signal in base LambdaCDM. Counting it or not is a convention.",
+   "WMAP 9-year with BB": 2042,
+   "WMAP 9-year TT and TE only": 1998,
+   "Planck 2015 lowTEB with BB": 112,
+   "Planck 2015 lowTEB without BB": 84,
+   "conclusion": "at most 44 of 2042 at WMAP 9-year and 28 of 877 at Planck 2015; below 4 % in every case and it changes no ordering in the series"
+  },
+  "Planck 2015 low-ell reading": {
+   "question": "the PR2 chains were not retrievable, so which low-ell likelihood the baseline used is read from the release's paper rather than from a run configuration",
+   "lowTEB (used here)": 112,
+   "lowT / commander alone": 28,
+   "effect on the 2015 total N1": "877 against 793, i.e. 11 %"
+  },
+  "N4 against N1": {
+   "question": "how far the bandpower correlations reduce the effective count",
+   "Planck 2018 high-ell TT,TE,EE": {
+    "N1": 2289,
+    "N4": 1058.3882001525487,
+    "ratio": 0.4623801660780029
+   },
+   "Planck 2018 high-ell TT only": {
+    "N1": 765,
+    "N4": 269.78399726093295,
+    "ratio": 0.35265881994893195
+   },
+   "Planck 2018 lensing": {
+    "N1": 9,
+    "N4": 8.804753719103562,
+    "ratio": 0.9783059687892847
+   },
+   "conclusion": "the correlations cost about a factor of two in the temperature-and-polarization case and about a factor of three in temperature alone; they do not change the order of magnitude of N"
+  },
+  "f_sky in N3": {
+   "question": "METHOD 4 forbids guessing f_sky, so N3 is quoted at f_sky = 1 and is an upper bound everywhere",
+   "WMAP 1-year TT, f_sky = 1": 811797.0,
+   "WMAP 1-year TT, f_sky from tt_diag.dat": 619658.0318866,
+   "WMAP 9-year TT, f_sky = 1": 1442397.0,
+   "WMAP 9-year TT, f_sky from the shipped input file": 1031914.8887571276,
+   "conclusion": "the shipped f_sky reduces N3 by 24 % at the 1-year vintage and by 32 % at the 9-year one. The upper bound overstates by less than a factor of 1.5, so no statement about the order of magnitude of N3 turns on it. For Planck the per-cross-spectrum f_sky is tabulated in Planck 2015 XI Table 16 (66/57/49/47 % in TT, 41-70 % in TE and EE) and Planck 2018 V states that the 2018 masks are the 2015 masks, so the same reduction applies there; it is not folded into the reported N3, which stays the stated upper bound."
+  }
+ }
+}

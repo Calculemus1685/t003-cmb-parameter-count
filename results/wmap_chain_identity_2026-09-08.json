@@ -1,0 +1,352 @@
+{
+  "record": "Phase 4 identity check on the WMAP chains retrieved from LAMBDA. Not the brief section 4 validation, which is per-vintage and belongs to a later phase: the question here is only whether the file that arrived is the run its page claimed, after DISCREPANCIES D10 showed that one of them is not.",
+  "written_utc": "2026-09-08",
+  "reader": "code/wmap_chain.py",
+  "published_comparison_values": {
+    "WMAP5_alone": {
+      "source": "Dunkley et al. 2009, arXiv:0803.0586v2, abstract, PDF p.1",
+      "quote": "Omega_b h^2 = 0.02273 +/- 0.00062, Omega_c h^2 = 0.1099 +/- 0.0062, Omega_Lambda = 0.742 +/- 0.030, n_s = 0.963 +0.014 -0.015, tau = 0.087 +/- 0.017, sigma_8 = 0.796 +/- 0.036, h = 0.719 +0.026 -0.027"
+    },
+    "WMAP7_alone": {
+      "source": "Komatsu et al. 2011, arXiv:1001.4538v3, Table 1, PDF p.4",
+      "quote": "100 Omega_b h^2 = 2.249 +0.056 -0.057, Omega_c h^2 = 0.1120 +/- 0.0056, Omega_Lambda = 0.727 +0.030 -0.029, n_s = 0.967 +/- 0.014, tau = 0.088 +/- 0.015, sigma_8 = 0.811 +0.030 -0.031, H0 = 70.4 +/- 2.5",
+      "caveat": "Table 1 footnote a: these are computed with RECFAST 1.5 and version 4.1 of the WMAP likelihood code, while the rest of the paper uses RECFAST 1.4.2 and version 4.0. The released chain is a v4 build, so agreement to the printed digit is not expected and is not what the check asks for."
+    },
+    "WMAP3_alone": {
+      "source": "Dunkley et al. 2009, arXiv:0803.0586v2, Table 2, PDF p.10, column '3 Year Mean'",
+      "quote": "100 Omega_b h^2 = 2.229 +/- 0.073, Omega_c h^2 = 0.1054 +/- 0.0078, Omega_Lambda = 0.759 +/- 0.034, n_s = 0.958 +/- 0.016, tau = 0.089 +/- 0.030, sigma_8 = 0.761 +/- 0.049, Omega_m = 0.241 +/- 0.034, H0 = 73.2 +3.1 -3.2"
+    },
+    "WMAP9_alone": {
+      "source": "Hinshaw et al. 2013, arXiv:1212.5226v3, Table 4, PDF p.11, column 'WMAP'",
+      "quote": "Omega_b h^2 = 0.02264 +/- 0.00050, Omega_c h^2 = 0.1138 +/- 0.0045, Omega_Lambda = 0.721 +/- 0.025, 10^9 Delta_R^2 = 2.41 +/- 0.10, n_s = 0.972 +/- 0.013, tau = 0.089 +/- 0.014, H0 = 70.0 +/- 2.2, sigma_8 = 0.821 +/- 0.023"
+    }
+  },
+  "runs": {
+    "wmap5_alone_v3": {
+      "chain_dir": "data/extracted/wmap/wmap5_lcdm_sz_lens_wmap5_chains_v3/chain1",
+      "likelihood_include": "2  ../../Inifile/Likes/wmap5.ini",
+      "rows": 20401,
+      "sum_weight": 99997.0,
+      "statistics": {
+        "omegabh2": {
+          "weighted_mean": 0.022726073360600816,
+          "weighted_sd": 0.0006144384252084084,
+          "min": 0.02039372,
+          "max": 0.02498187
+        },
+        "omegach2": {
+          "weighted_mean": 0.10988618423462705,
+          "weighted_sd": 0.006267774225372932,
+          "min": 0.08836416,
+          "max": 0.1376228
+        },
+        "omegal": {
+          "weighted_mean": 0.7419098185305559,
+          "weighted_sd": 0.030043139865650128,
+          "min": 0.5991031,
+          "max": 0.8366244
+        },
+        "tau": {
+          "weighted_mean": 0.08741005658889768,
+          "weighted_sd": 0.0170975147454151,
+          "min": 0.01837071,
+          "max": 0.1609656
+        },
+        "ns002": {
+          "weighted_mean": 0.9634944324099723,
+          "weighted_sd": 0.014436230777662876,
+          "min": 0.9082527,
+          "max": 1.028758
+        },
+        "asz": {
+          "weighted_mean": 1.0352685631969218,
+          "weighted_sd": 0.5765192996138223,
+          "min": 0.0002586544,
+          "max": 1.999971
+        },
+        "H0": {
+          "weighted_mean": 71.93140014395723,
+          "weighted_sd": 2.6595893704262408,
+          "min": 62.20770019145265,
+          "max": 83.66989458605335
+        },
+        "sigma8": {
+          "weighted_mean": 0.7963535257887737,
+          "weighted_sd": 0.03576102199756444,
+          "min": 0.6675567,
+          "max": 0.9333834
+        }
+      }
+    },
+    "wmap5_plus_sn_v3p1": {
+      "chain_dir": "data/extracted/wmap/wmap5_lcdm_sz_lens_wmap5_snall_chains_v3p1/chain1",
+      "likelihood_include": "2  ../../Inifile/Likes/wmap5+snunion.ini",
+      "rows": 20991,
+      "sum_weight": 99999.0,
+      "statistics": {
+        "omegabh2": {
+          "weighted_mean": 0.02268186372883729,
+          "weighted_sd": 0.000602031163869166,
+          "min": 0.02046631,
+          "max": 0.02498588
+        },
+        "omegach2": {
+          "weighted_mean": 0.11308547356403564,
+          "weighted_sd": 0.00446916565706743,
+          "min": 0.09458429,
+          "max": 0.1309659
+        },
+        "omegal": {
+          "weighted_mean": 0.7264743245562456,
+          "weighted_sd": 0.020884947032416865,
+          "min": 0.6250482,
+          "max": 0.8015962
+        },
+        "tau": {
+          "weighted_mean": 0.08493267034350344,
+          "weighted_sd": 0.016623958800772047,
+          "min": 0.02903067,
+          "max": 0.1721101
+        },
+        "ns002": {
+          "weighted_mean": 0.9607073282522826,
+          "weighted_sd": 0.013867566267312899,
+          "min": 0.9100674,
+          "max": 1.025153
+        },
+        "asz": {
+          "weighted_mean": 0.9966072851776434,
+          "weighted_sd": 0.5792112391987358,
+          "min": 7.659197e-05,
+          "max": 1.999968
+        },
+        "H0": {
+          "weighted_mean": 70.55774407093679,
+          "weighted_sd": 1.7885938427004806,
+          "min": 63.80228437410651,
+          "max": 77.5776755599625
+        },
+        "sigma8": {
+          "weighted_mean": 0.8113573562245622,
+          "weighted_sd": 0.029521362359745503,
+          "min": 0.6959044,
+          "max": 0.9231245
+        }
+      }
+    },
+    "wmap7_norm_v4": {
+      "chain_dir": "data/extracted/wmap/wmap7_lcdm_sz_lens_wmap7_chains_norm_v4/chain1",
+      "likelihood_include": "2  ../../Inifile_p4/Likes/wmap.ini",
+      "rows": 17818,
+      "sum_weight": 99998.0,
+      "statistics": {
+        "omegabh2": {
+          "weighted_mean": 0.02257845594441889,
+          "weighted_sd": 0.0005847480336760282,
+          "min": 0.02036367,
+          "max": 0.02499452
+        },
+        "omegach2": {
+          "weighted_mean": 0.11085272029480589,
+          "weighted_sd": 0.005590138431271074,
+          "min": 0.09119125,
+          "max": 0.1327489
+        },
+        "omegal": {
+          "weighted_mean": 0.7335405609612191,
+          "weighted_sd": 0.028975401802597126,
+          "min": 0.5998596,
+          "max": 0.8270951
+        },
+        "tau": {
+          "weighted_mean": 0.08835872126652532,
+          "weighted_sd": 0.015247171950103994,
+          "min": 0.03606898,
+          "max": 0.1610407
+        },
+        "ns002": {
+          "weighted_mean": 0.9634541138972779,
+          "weighted_sd": 0.014169219334869785,
+          "min": 0.9040226,
+          "max": 1.018101
+        },
+        "asz": {
+          "weighted_mean": 0.9741308761359537,
+          "weighted_sd": 0.5736675120869024,
+          "min": 0.0002154112,
+          "max": 1.999851
+        },
+        "H0": {
+          "weighted_mean": 70.98643360610296,
+          "weighted_sd": 2.5415860562192005,
+          "min": 61.911655861174,
+          "max": 82.3182610521825
+        },
+        "sigma8": {
+          "weighted_mean": 0.8005941874707494,
+          "weighted_sd": 0.030481588034344805,
+          "min": 0.6899085,
+          "max": 0.9174772
+        }
+      }
+    },
+    "wmap9_v5": {
+      "chain_dir": "data/extracted/wmap/wmap9_lcdm_wmap9_chains_v5",
+      "likelihood_include": null,
+      "rows": 1296570,
+      "sum_weight": 5604304.0,
+      "statistics": {
+        "omegabh2": {
+          "weighted_mean": 0.02263869517865789,
+          "weighted_sd": 0.0005014618822703493,
+          "min": 0.020332415660617977,
+          "max": 0.025464378905925924
+        },
+        "omegach2": {
+          "weighted_mean": 0.11377923556804445,
+          "weighted_sd": 0.004563026155422241,
+          "min": 0.09105478953409278,
+          "max": 0.1367170931339625
+        },
+        "omegal": {
+          "weighted_mean": 0.7205761798421593,
+          "weighted_sd": 0.025553778227903765,
+          "min": 0.5657470161337572,
+          "max": 0.8261354597281817
+        },
+        "tau": {
+          "weighted_mean": 0.08879318481432058,
+          "weighted_sd": 0.013919692465510926,
+          "min": 0.02606866137810615,
+          "max": 0.1742126136163629
+        },
+        "ns002": {
+          "weighted_mean": 0.9724002589997846,
+          "weighted_sd": 0.0129514787059864,
+          "min": 0.9131585782426526,
+          "max": 1.0408459878419503
+        },
+        "asz": {
+          "weighted_mean": 0.9713082061512298,
+          "weighted_sd": 0.5768378337666498,
+          "min": 2.321179418036e-06,
+          "max": 1.9999980719140722
+        },
+        "H0": {
+          "weighted_mean": 70.03330800297816,
+          "weighted_sd": 2.1864604936019867,
+          "min": 59.82792062084481,
+          "max": 82.31025739380513
+        },
+        "sigma8": {
+          "weighted_mean": 0.820647684598986,
+          "weighted_sd": 0.02306708140221566,
+          "min": 0.7011865901158989,
+          "max": 0.9253483949087457
+        }
+      }
+    },
+    "wmap3_v2p2": {
+      "chain_dir": "data/extracted/wmap/wmap3_lcdm_wmap_chains_v2p2",
+      "likelihood_include": null,
+      "rows": 25052,
+      "sum_weight": 100665.0,
+      "n_files": 5,
+      "rows_per_file": [
+        5164,
+        4708,
+        5056,
+        3429,
+        6695
+      ],
+      "statistics": {
+        "omegabh2": {
+          "weighted_mean": 0.0222899257443004,
+          "weighted_sd": 0.0007303191523991574,
+          "min": 0.01974064,
+          "max": 0.02537525
+        },
+        "omegach2": {
+          "weighted_mean": 0.10538930552197884,
+          "weighted_sd": 0.00787190477242551,
+          "min": 0.07101599,
+          "max": 0.1388273
+        },
+        "theta": {
+          "weighted_mean": 1.0388684374608852,
+          "weighted_sd": 0.0036388337927100232,
+          "min": 1.024689,
+          "max": 1.05251
+        },
+        "tau": {
+          "weighted_mean": 0.08869058871952316,
+          "weighted_sd": 0.030387184052240914,
+          "min": 0.0001084028,
+          "max": 0.2028592
+        },
+        "ns": {
+          "weighted_mean": 0.9575433703650722,
+          "weighted_sd": 0.01629719113856821,
+          "min": 0.8974043,
+          "max": 1.021967
+        },
+        "logA": {
+          "weighted_mean": 3.1558532066259373,
+          "weighted_sd": 0.05750765196852604,
+          "min": 2.901005,
+          "max": 3.366474
+        },
+        "asz": {
+          "weighted_mean": 1.0262289375250235,
+          "weighted_sd": 0.5733248999279295,
+          "min": 2.634525e-05,
+          "max": 1.999949
+        },
+        "omegal": {
+          "weighted_mean": 0.7592267060706303,
+          "weighted_sd": 0.03468021689362674,
+          "min": 0.5811935,
+          "max": 0.8865811
+        },
+        "omegam": {
+          "weighted_mean": 0.24077329392936966,
+          "weighted_sd": 0.03468021689362674,
+          "min": 0.1134189,
+          "max": 0.4188065
+        },
+        "sigma8": {
+          "weighted_mean": 0.7607973871961456,
+          "weighted_sd": 0.04868218604495521,
+          "min": 0.5577979,
+          "max": 0.9548076
+        },
+        "H0": {
+          "weighted_mean": 73.19789355605226,
+          "weighted_sd": 3.2289972393346904,
+          "min": 60.90851,
+          "max": 90.53024
+        }
+      }
+    }
+  },
+  "verdict": {
+    "wmap5_alone_v3": "IS the published WMAP5-alone chain. logfile.txt line 2 is Likes/wmap5.ini, and every one of the seven values Dunkley 2009's abstract quotes is reproduced to the digits printed there: 0.02273, 0.1099, 0.7419 vs 0.742, 0.9635 vs 0.963, 0.0874 vs 0.087, 0.7964 vs 0.796, H0 71.93 vs h 0.719. Used for WMAP5.",
+    "wmap5_plus_sn_v3p1": "IS NOT a WMAP-alone chain. logfile.txt line 2 is Likes/wmap5+snunion.ini and the output path is .../wmap5+snunion/chain1/. Its Omega_Lambda 0.7265, H0 70.56 and sigma_8 0.8114 are outside the published WMAP5-alone errors in the direction supernovae push them. Kept as the evidence for D10; not used.",
+    "wmap7_norm_v4": "IS a WMAP7-alone chain. logfile.txt line 2 is Likes/wmap.ini. Its values sit at the WMAP7 published position and not the WMAP5 one: Omega_c h^2 0.1109 against WMAP7's published 0.1120 and WMAP5's 0.1099; Omega_Lambda 0.7335 against 0.727 and 0.742; H0 70.99 against 70.4 and 71.9. The residual offsets are the size the RECFAST/likelihood version difference of Komatsu 2011 footnote a would produce. Note that the run's own output path says .../lcdm+lz/wmap5/chain1/ and its proposal covariance is q32_lcdm_wmap5: those are build-tree labels carried over from the 5-year run and are not evidence about the data. Line 2 and the numbers are.",
+    "wmap3_v2p2": "IS the published WMAP3-alone chain. Five files, 25 052 rows, 25 columns, total weight 100 665, integer weights, read on the column map in the README that ships with the tarball. Every value Dunkley 2009 Table 2 prints in its '3 Year Mean' column is reproduced to the digits printed: 0.02229 +/- 0.00073, 0.10539 vs 0.1054, 0.75923 vs 0.759, 0.95754 vs 0.958, 0.08869 vs 0.089, 0.76080 vs 0.761, Omega_m 0.24077 vs 0.241, H0 73.198 vs 73.2. Used for WMAP3.",
+    "wmap9_v5": "IS the published WMAP9-alone chain. Six chains concatenated with the first 100 points of each discarded, 1 296 570 rows, total weight 5 604 304, integer weights 1 to 71. Against Hinshaw 2013 Table 4 column 'WMAP', the largest deviation of the seven comparable means is 0.031 sigma_pub (n_s); the others are within 0.017. Used for WMAP9."
+  },
+  "observation_for_phase_6": "A_SZ in all three chains has weighted sd 0.5737 to 0.5792 on the range [0, 2]. A flat prior on [0, 2] has sigma_prior = 2/sqrt(12) = 0.57735 under A9, so r = sigma_post/sigma_prior is 0.994, 1.003 and 0.999. The WMAP data do not constrain A_SZ at all. This is an observation, not a classification: Phase 6 applies the METHOD section 5 rule.",
+  "asz_is_sampled_in_every_wmap_vintage_retrieved": {
+    "correction": "An earlier note in results/vintage_sources_2026-09-08.json read the LAMBDA model name lcdm_wmap9, which lacks the 'sz' that lcdm_sz_lens_wmap5 and lcdm_sz_lens_wmap7 carry, as a hint that WMAP9 might not sample A_SZ. It does. The chain directory contains an 'asz' file and its values vary. The naming was not evidence and is now superseded by the file.",
+    "weighted_sd_of_asz": {
+      "wmap3": 0.57332,
+      "wmap5_alone": 0.57652,
+      "wmap7": 0.57367,
+      "wmap9": 0.57684
+    },
+    "flat_prior_sd": 0.5773502691896258,
+    "range_observed": "[0, 2] in all four",
+    "note": "sigma_prior for a flat prior on [0, 2] is 2/sqrt(12) = 0.577350 under A9. The ratio r = sigma_post/sigma_prior is 0.9930, 0.9986, 0.9937 and 0.9991 for the four vintages. The WMAP data place no constraint on A_SZ at any vintage. This is an observation recorded where it was found; the classification is Phase 6's under the METHOD section 5 rule, and Phase 6 must take sigma_prior from the run's own configuration rather than from this note."
+  }
+}

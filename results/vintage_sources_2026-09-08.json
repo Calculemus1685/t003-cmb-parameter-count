@@ -1,0 +1,433 @@
+{
+  "record": "Phase 4 of T003. What each release's own likelihood paper and shipped likelihood files state was varied, and under what priors. Transcribed by hand from the retrieved PDFs and read directly out of the retrieved likelihood source; nothing here is recalled from memory. Page numbers are pages of the retrieved PDF, located with code/pdf_find.py.",
+  "written_utc": "2026-09-08",
+  "caveat": "These are the RELEASES' OWN declarations (P_field material, METHOD section 3.1). They are not this task's count. The counting under RUBRIC 1.2 is Phase 5's work and must be done from the shipped files, which outrank the prose where the two disagree (brief section 4).",
+  "WMAP1_2003": {
+    "release": "WMAP 1-year, LAMBDA DR1",
+    "papers": {
+      "parameters": "Spergel et al. 2003, arXiv:astro-ph/0302209v3, 17 Jun 2003",
+      "likelihood": "Verde et al. 2003, arXiv:astro-ph/0302218v3, 14 Aug 2003",
+      "power_spectrum": "Hinshaw et al. 2003, arXiv:astro-ph/0302217v1, 11 Feb 2003"
+    },
+    "declared_sampled_set": [
+      "h",
+      "Omega_m h^2",
+      "Omega_b h^2",
+      "tau",
+      "n_s",
+      "A"
+    ],
+    "declared_count_field": 6,
+    "declared_nuisance": 0,
+    "priors_as_stated": "Flat priors on the basic parameters; positivity constraints on the matter and baryon density; flat prior on tau bounded by tau < 0.3. Spergel 2003 p.4.",
+    "note_on_amplitude": "A is the normalisation of CMBFAST 4.1 under option UNNORM, not ln(10^10 A_s). Spergel 2003 p.4 gives |Delta_R|^2 = 2.95e-9 A. The six of 2003 are not the six of 2018; the series table must say so.",
+    "ell_ranges_from_code": {
+      "TT": "2 to 900. compute_likelihood.F sets tarrsiz=900 and d_mapt_lmin=2; tt_diag.dat has 899 rows, ell=2..900.",
+      "TE": "2 to 450 as used. d_mapte_ltot=450 in compute_mapte_likelihood (line 489) and compute_mapte_fisher (line 595).",
+      "TE_file_trap": "te_diag.dat holds 511 rows running to ell=512, and the reader routine common_te_likelihood (line 132) declares d_mapte_ltot=512. The file therefore carries 62 multipoles more than the likelihood uses. Counting rows in te_diag.dat gives the wrong N."
+    },
+    "degrees_of_freedom_cross_check": "Spergel 2003 Table 1 (PDF p.6) reports chi2_eff/nu = 1431/1342 for the WMAP-only fit. 899 TT + 449 TE = 1348 data points, and 1348 - 6 = 1342. The paper's own nu is consistent with N = 1348 and P = 6 to the unit.",
+    "beam_and_point_sources": "The 1-year code has no beam-eigenmode module. Beam and point-source uncertainty enters through the off-diagonal Fisher terms in tt_offdiag.dat / te_offdiag.dat (compute_likelihood.F comments at lines 93, 233 and 358), i.e. inside the covariance and not as parameters.",
+    "chains": "NOT RETRIEVABLE. See results field 'gaps'."
+  },
+  "WMAP3_2006": {
+    "release": "WMAP 3-year, LAMBDA DR2",
+    "papers": {
+      "cosmology": "Spergel et al. 2007, arXiv:astro-ph/0603449v2, 27 Feb 2007",
+      "polarisation": "Page et al. 2007, arXiv:astro-ph/0603450v2, 27 Feb 2007",
+      "temperature": "Hinshaw et al. 2007, arXiv:astro-ph/0603451v2, 27 Feb 2007"
+    },
+    "likelihood_code": "wmap_likelihoodcode_v2p2p2, software only",
+    "options_file": "WMAP_3yr_options.F90",
+    "ell_ranges_from_code": {
+      "ttmin": 2,
+      "ttmax": 1000,
+      "temin": 2,
+      "temax": 450,
+      "lowl_max": 30,
+      "lowl_tt_res": 4,
+      "comment": "use_lowl_TT true (pixel TT for ell <= lowl_max), use_lowl_pol true (TE/EE/BB pixel likelihood for ell < 24), use_TT true, use_TE true, use_TT_beam_ptsrc true."
+    },
+    "beam_and_point_sources": {
+      "n_beam_modes": 9,
+      "point_source_modes": 1,
+      "total_modes": 10,
+      "treatment": "Marginalised analytically inside compute_tt_beam_and_ptsrc_chisq, not sampled. METHOD section 3.3 column B.",
+      "ptsrc_err_hardcoded": 0.214,
+      "ptsrc_err_source_comment": "!! == 0.003/0.014, WMAP_3yr_tt_beam_and_ptsrc_corr.f90 line 23"
+    },
+    "chains": "wmap_lcdm_wmap_v2p2.tar.gz, WMAP data alone, 1650558 B",
+    "chain_verified": "Reproduces Dunkley 2009 Table 2 column '3 Year Mean' to the printed digits. Older layout: five whitespace-separated files with 25 fixed columns described in the README that ships with the tarball, not one file per parameter."
+  },
+  "WMAP5_2008": {
+    "release": "WMAP 5-year, LAMBDA DR3",
+    "papers": {
+      "likelihood_and_parameters": "Dunkley et al. 2009, arXiv:0803.0586v2, 19 Oct 2008",
+      "interpretation": "Komatsu et al. 2009, arXiv:0803.0547v2, 17 Oct 2008"
+    },
+    "declared_sampled_set": [
+      "omega_b",
+      "omega_c",
+      "Omega_Lambda",
+      "tau",
+      "n_s",
+      "Delta_R^2",
+      "A_SZ"
+    ],
+    "declared_count_field": "6 cosmological + 1 nuisance (A_SZ)",
+    "priors_as_stated": "Dunkley 2009 eq. (7), PDF p.8: 'We limit 0 < A_SZ < 2 and impose unbounded uniform priors on the remaining six parameters.' Delta_R^2 and n_s are defined at k0 = 0.002/Mpc.",
+    "likelihood_code": "likelihood_v3 (v3.2), software only",
+    "ell_ranges_from_code": {
+      "ttmin": 2,
+      "ttmax": 1000,
+      "temin": 2,
+      "temax": 450,
+      "lowl_max": 32,
+      "lowl_tt_res": 4,
+      "use_gibbs": true,
+      "gibbs_ell_max": 32,
+      "comment": "The low-ell TT likelihood becomes Gibbs/Blackwell-Rao at this release; WMAP_5yr_options.F90 names the sigma file explicitly."
+    },
+    "beam_and_point_sources": {
+      "n_beam_modes": 9,
+      "point_source_modes": 1,
+      "total_modes": 10,
+      "treatment": "Marginalised internally, not sampled."
+    },
+    "chains": "wmap_lcdm_sz_lens_wmap5_chains_v3.tar.gz, 6 470 677 B, logfile Likes/wmap5.ini. Reproduces every value in Dunkley 2009's abstract. The file linked from LAMBDA's own WMAP5-alone page, wmap_lcdm_sz_lens_wmap5_snall_chains_v3p1.tar.gz, is the WMAP5+SN chain and is NOT used; see DISCREPANCIES D10."
+  },
+  "WMAP7_2011": {
+    "release": "WMAP 7-year, LAMBDA DR4",
+    "papers": {
+      "likelihood_and_spectra": "Larson et al. 2011, arXiv:1001.4635v2, 7 Jul 2010",
+      "interpretation": "Komatsu et al. 2011, arXiv:1001.4538v3, 9 Nov 2010"
+    },
+    "declared_nuisance": "A_SZ, sampled. Larson 2011 Table 1 footnote b, PDF p.10: 'A_SZ is sampled in the 7-year WMAP Markov chains, with a flat prior 0 < A_SZ < 2'.",
+    "priors_as_stated": "Larson 2011 PDF p.11: the chain code adds 0.001 < Omega_b h^2 < 0.2, 0.0 < Omega_c h^2 < 0.5, 0 < Omega_Lambda, 0.04 < h^2 < 1.0, 0.01 < tau < 0.7. H0 is not sampled: it follows from Omega_b + Omega_c + Omega_Lambda = 1.",
+    "likelihood_code": "likelihood_v4p1",
+    "ell_ranges_from_code": {
+      "ttmin": 2,
+      "ttmax": 1200,
+      "temin": 2,
+      "temax": 800,
+      "lowl_max": 32,
+      "lowl_tt_res": 4,
+      "use_gibbs": true,
+      "gibbs_ell_max": 32
+    },
+    "beam_and_point_sources": {
+      "n_beam_modes": 9,
+      "point_source_modes": 1,
+      "total_modes": 10,
+      "ptsrc_err_hardcoded": 0.1,
+      "treatment": "Marginalised internally, not sampled."
+    },
+    "chains": "wmap_lcdm_sz_lens_wmap7_chains_norm_v4.tar.gz, 6019401 B",
+    "chain_verified": "logfile.txt line 2 is Likes/wmap.ini and the means sit at WMAP7's published position, not WMAP5's. Its output path reads .../lcdm+lz/wmap5/chain1/ and its proposal covariance is q32_lcdm_wmap5; both are build-tree labels carried over from the 5-year run."
+  },
+  "WMAP9_2013": {
+    "release": "WMAP 9-year, LAMBDA DR5",
+    "papers": {
+      "parameters": "Hinshaw et al. 2013, arXiv:1212.5226v3, 4 Jun 2013",
+      "maps_and_results": "Bennett et al. 2013, arXiv:1212.5225v3, 4 Jun 2013"
+    },
+    "declared_nuisance": "Hinshaw 2013 section 2.3, PDF p.5: A_SZ, one clustered point-source amplitude A_cps, and two Poisson point-source amplitudes are introduced for the WMAP+eCMB combination (WMAP with ACT and SPT). The statements are about the combined fit, not about WMAP alone. What the WMAP-alone baseline chain sampled has to be read from the chain, and Phase 5 does that.",
+    "signal_from_the_archive_naming": "SUPERSEDED IN THIS PHASE. The DR3 and DR4 baseline model pages are named lcdm_sz_lens_wmap5 and lcdm_sz_lens_wmap7 and the DR5 one is lcdm_wmap9, without 'sz'. That looked like a hint that WMAP9 stopped sampling A_SZ. It is not: the retrieved WMAP9 chain has an 'asz' file whose values vary over [0, 2] with weighted sd 0.5768. A_SZ is sampled in all four WMAP vintages for which a chain exists. See results/wmap_chain_identity_2026-09-08.json.",
+    "likelihood_code": "wmap_likelihood_v5, both software-only and full-with-data retrieved",
+    "ell_ranges_from_code": {
+      "ttmin": 2,
+      "ttmax": 1200,
+      "temin": 2,
+      "temax": 800,
+      "lowl_max": 32,
+      "lowl_tt_res": 4,
+      "use_gibbs": true,
+      "gibbs_ell_max": 32
+    },
+    "beam_and_point_sources": {
+      "n_beam_modes": 9,
+      "point_source_modes": 1,
+      "total_modes": 10,
+      "ptsrc_err_hardcoded": 0.1,
+      "treatment": "Marginalised internally, not sampled."
+    },
+    "chains": "wmap_lcdm_wmap9_chains_v5.tar.gz",
+    "chain_verified": "Reproduces Hinshaw 2013 Table 4 column 'WMAP' on all seven comparable parameters to within 0.031 sigma_pub. 1 296 570 rows, six chains concatenated, integer weights.",
+    "data_files_as_shipped": {
+      "source": "wmap_likelihood_full_v5.tar.gz, unpacked at data/extracted/wmap/wmap9_likelihood_full_v5/wmap_likelihood_v5/data/",
+      "highl_TT": {
+        "file": "highl/wmap_likelihood_inputs_tt.p4v6.wmap9.kq85.cinv_v3.dat",
+        "rows": 1199,
+        "ell_first": 2,
+        "ell_last": 1200,
+        "agrees_with": "ttmin=2, ttmax=1200 in WMAP_9yr_options.F90"
+      },
+      "highl_TE": {
+        "file": "highl/wmap_likelihood_inputs_te.p5_final.dat",
+        "rows": 799,
+        "ell_first": 2,
+        "ell_last": 800,
+        "agrees_with": "temin=2, temax=800 in WMAP_9yr_options.F90"
+      },
+      "beam_modes": {
+        "file": "highl/top_ten_modes.beam_covariance_VW_combined.dat",
+        "rows": 11990,
+        "structure": "10 modes x 1199 multipoles, index columns (mode, ell)",
+        "modes_in_file": 10,
+        "modes_used": 9,
+        "why": "WMAP_9yr_tt_beam_ptsrc_chisq.f90 sets n_beam_modes = 9 and its read loop keeps a row only `If (i <= n_beam_modes)`. The file is named top_ten_modes and holds ten; the likelihood uses nine and discards the tenth. Counting modes by reading the file gives 10 where the answer is 9. Same class of trap as D9.",
+        "plus": "one point-source mode, so 10 marginalised modes in total (METHOD section 3.3 column B)"
+      },
+      "open_question_for_phase_7": "Whether the high-ell MASTER TT chi-square runs from ell = 2 or from lowl_max + 1 = 33 when use_lowl_TT is true has to be read out of WMAP_9yr_likelihood.F90 before N1 is computed. If the two overlap, 1199 + 799 double-counts the low-ell multipoles."
+    }
+  },
+  "PLANCK_2013_PR1": {
+    "release": "Planck 2013, PR1",
+    "papers": {
+      "likelihood": "Planck 2013 results XV, arXiv:1303.5075v2, 25 Mar 2013",
+      "parameters": "Planck 2013 results XVI, arXiv:1303.5076v3, 20 Mar 2014"
+    },
+    "declared_count_field": {
+      "quote": "We use the likelihood to estimate six LambdaCDM cosmological parameters, together with a set of 14 nuisance parameters (11 foreground parameters, two relative calibration parameters, and one beam error parameter), described in Sect. 3.",
+      "source": "Planck 2013 XV, PDF p.12",
+      "total": 20
+    },
+    "beam_treatment": {
+      "quote": "The calibration parameters c100 and c217 are relative to the 143 x 143 GHz cross-spectrum, whose calibration is held fixed. Only the first beam error eigenmode of the 100x100 GHz cross-spectrum is explored, all other eigenmodes being internally marginalised over.",
+      "source": "Planck 2013 XV footnote 7, PDF p.12",
+      "consequence": "PR1 CAMspec samples exactly one beam eigenmode (beta_11). PR2 samples none. This is the migration METHOD section 3.3 opened column B for, and it is now documented at both ends."
+    },
+    "multipole_ranges_camspec": {
+      "source": "Planck 2013 XV Table 4, PDF p.12",
+      "100x100": "50-1200, mask CL49",
+      "143x143": "50-2000, mask CL31",
+      "143x217": "500-2500, mask CL31",
+      "217x217": "500-2500, mask CL31",
+      "combined": "50-2500"
+    },
+    "cosmological_priors": {
+      "source": "Planck 2013 XV Table 5, PDF p.13",
+      "omega_b": "[0.005, 0.1]",
+      "omega_c": "[0.001, 0.99]",
+      "100theta_MC": "[0.5, 10.0]",
+      "tau": "Gaussian (0.088 +/- 0.015)",
+      "n_s": "[0.9, 1.1]",
+      "ln(1e10 A_s)": "[2.7, 4.0]",
+      "Omega_K": "[-0.3, 0.3], baseline 0",
+      "Y_P": "[0.1, 0.5], baseline BBN",
+      "H0": "[20, 100]",
+      "WARNING": "The Gaussian tau prior is what the LIKELIHOOD paper imposes for its Planck-alone exploration, where no low-ell polarisation is used. The baseline chain of the PARAMETER paper is Planck+WP, in which the WMAP polarisation likelihood constrains tau and the prior is flat. Reading Table 5 as the baseline run's prior would classify tau as 'supplied' for the wrong reason. Phase 6 takes tau's prior from the chain's own .inputparams."
+    },
+    "foreground_table": "Planck 2013 XV Table 6, PDF p.13, with a 'Likelihood' column marking each parameter C (CamSpec) and/or P (Plik). The two high-ell likelihoods of 2013 do not have the same parameter list, and the baseline is CamSpec.",
+    "parameter_paper_priors": {
+      "source": "Planck 2013 XVI Table 1, PDF p.6. 'The top block contains parameters with uniform priors that are varied in the MCMC chains.'",
+      "omega_b": "[0.005, 0.1]",
+      "omega_c": "[0.001, 0.99]",
+      "100theta_MC": "[0.5, 10.0]",
+      "tau": "[0.01, 0.8], UNIFORM",
+      "n_s": "[0.9, 1.1]",
+      "ln(1e10 A_s)": "[2.7, 4.0]",
+      "Omega_K": "[-0.3, 0.3] baseline 0",
+      "sum m_nu": "[0, 5] baseline 0.06",
+      "m_eff_sterile": "[0, 3] baseline 0",
+      "w0": "[-3.0, -0.3] baseline -1",
+      "wa": "[-2, 2] baseline 0",
+      "N_eff": "[0.05, 10.0] baseline 3.046",
+      "Y_P": "[0.1, 0.5] baseline BBN",
+      "A_L": "[0, 10] baseline 1",
+      "n_t": "n_t = -r_0.05/8, fixed by the inflation consistency relation, i.e. METHOD class R",
+      "dn_s/dlnk": "[-1, 1] baseline 0",
+      "r_0.05": "[0, 2] baseline 0",
+      "H0": "[20, 100]"
+    },
+    "tau_prior_conflict_resolved": "Planck 2013 XV Table 5 (PDF p.13) gives tau a Gaussian prior (0.088 +/- 0.015); Planck 2013 XVI Table 1 (PDF p.6) gives tau a uniform prior [0.01, 0.8] and states plainly that the top block is what is varied in the MCMC chains. The two are not in contradiction: the likelihood paper explores Planck alone, where nothing constrains tau and a prior must stand in for the missing low-ell polarisation, while the parameter paper's baseline is Planck+WP, where the WMAP polarisation likelihood supplies that information as data. The trap is real all the same: taking the prior from the likelihood paper would make tau come out 'supplied' in Phase 6 for a reason that has nothing to do with the baseline run. The prior used is the one in the chain's own .inputparams.",
+    "foreground_table_parameter_paper": {
+      "source": "Planck 2013 XVI Table 4 top block, PDF p.18",
+      "entries": [
+        "A^PS_100 [0,360]",
+        "A^PS_143 [0,270]",
+        "A^PS_217 [0,450]",
+        "r^PS_143x217 [0,1]",
+        "A^CIB_143 [0,20]",
+        "A^CIB_217 [0,80]",
+        "r^CIB_143x217 [0,1]",
+        "gamma^CIB [-2,2] with Gaussian (0.7 +/- 0.2)",
+        "A^tSZ [0,10]",
+        "A^kSZ [0,10]",
+        "xi^tSZxCIB [0,1]",
+        "c100 [0.98,1.02] with Gaussian (1.0006 +/- 0.0004)",
+        "c217 [0.95,1.05] with Gaussian (0.9966 +/- 0.0015)",
+        "beta_ij Gaussian (0 +/- 1), of which only beta_11 is sampled"
+      ],
+      "count": 14,
+      "agreement": "Fourteen entries, decomposing as 11 foreground + 2 relative calibration + 1 beam, exactly the decomposition Planck 2013 XV p.12 states in prose. The two papers of the release agree on the count.",
+      "range_difference_and_its_explanation": "Planck 2013 XV Table 6 gives A^CIB_143 [0,50], A^tSZ [0,50] and A^kSZ [0,50] where XVI Table 4 gives [0,20], [0,10] and [0,10]. XV says so itself on p.12: 'Note that on the parameters A^tSZ, A^kSZ and A^CIB_143 we are using larger prior ranges as compared to Planck Collaboration XVI (2013).' Documented by the collaboration, not a discrepancy. It does matter for Phase 6: sigma_prior for a flat prior is (b-a)/sqrt(12) under A9, so the same parameter would be classified differently depending on which paper's range were used. The chain's own .ranges settles it."
+    },
+    "shipped_likelihood_metadata": {
+      "source": "README of COM_Code_Likelihood-v1.0_R1.10.tar.gz, stored verbatim as data/paramfiles/planck2013_likelihood_PR1/README, SHA-256 47cd201b4aa4... This is the release's own description of its four likelihood files. PR1 predates the cldf directory container: the lensing likelihood is a single 371 449 B ASCII file, not a directory.",
+      "commander_v4.1_lm49.clik": {
+        "spectra": "TT",
+        "lmax": 49,
+        "extra_parameters": 0,
+        "note": "Commander-Ruler component-separated LFI and HFI maps."
+      },
+      "lowlike_v222.clik": {
+        "spectra": "TE, EE, BB",
+        "lmax": 32,
+        "extra_parameters": 0,
+        "note": "'It uses wmap9 data and code. More precisely, the polarization maps are the wmap9 one, while the T map is from Planck.' PR1's low-ell polarisation constraint on tau is the WMAP9 polarisation likelihood carried inside the Planck release. The series table must say so: PR1 and WMAP9 are not independent at low ell."
+      },
+      "CAMspec_v6.2TN_2013_02_26_dist.clik": {
+        "spectra": "TT",
+        "lmax": 2500,
+        "multipole_range_used": "50 to 2500",
+        "channels": "100, 143, 217 GHz HFI",
+        "extra_parameters": 14,
+        "parameter_list": [
+          "A_ps_100",
+          "A_ps_143",
+          "A_ps_217",
+          "A_cib_143",
+          "A_cib_217",
+          "A_sz",
+          "r_ps",
+          "r_cib",
+          "n_Dl_cib",
+          "cal_100",
+          "cal_217",
+          "xi_sz_cib",
+          "A_ksz",
+          "Bm_1_1"
+        ],
+        "readme_contradiction": "The README header says '14 extra parameters' and the sentence below it says 15; the list has 14 and matches the chain's .paramnames. See DISCREPANCIES D16."
+      },
+      "lensing_likelihood_v4_ref.clik_lensing": {
+        "spectra": "phiphi",
+        "lmax": 2048,
+        "multipole_range_used": "40 to 400",
+        "extra_parameters": 0,
+        "note": "Requires both the phiphi and the TT spectra as input."
+      }
+    },
+    "chain_directory_contents": {
+      "baseline": "data/extracted/chains_PR1/base_planck_lowl_lowLike/base/planck_lowl_lowLike/, stem base_planck_lowl_lowLike",
+      "chains": 8,
+      "paramnames_lines": 46,
+      "ranges_lines": 55,
+      "sampled": "20: the six cosmological (omegabh2 omegach2 theta tau ns logA) then the fourteen nuisance (aps100 aps143 aps217 acib143 acib217 asz143 psr cibr ncib cal0 cal2 xi aksz bm_1_1), in that order, lines 1-20",
+      "derived": "26, lines 21-46, each marked with a trailing asterisk",
+      "converge_stat": "9.5210550E-03, i.e. R - 1 = 0.009521055",
+      "ships_inputparams": true,
+      "no_likelihoods_file": "PR1 chain directories carry no .likelihoods file; that is a PR3 convention. The data combination is in the directory name and in .inputparams.",
+      "dist_subdirectory": ".converge, .corr, .covmat, .likestats, .margestats -- the published marginalised statistics, which a per-vintage validation can compare against directly."
+    }
+  },
+  "PLANCK_2015_PR2": {
+    "release": "Planck 2015, PR2",
+    "papers": {
+      "likelihood": "Planck 2015 results XI, arXiv:1507.02704v3, 30 Jun 2016",
+      "parameters": "Planck 2015 results XIII, arXiv:1502.01589v3, 17 Jun 2016"
+    },
+    "declared_count_field": {
+      "TT": {
+        "quote": "Our final high-l temperature likelihood, referred to as 'PlanckTT' marginalizes over 15 nuisance parameters (12 modelling the foregrounds, and 3 for calibration uncertainties).",
+        "source": "Planck 2015 XI, PDF p.63",
+        "total": 15
+      },
+      "TE_EE_additional": {
+        "quote": "They only include 12 additional nuisance parameters accounting for polarized foregrounds.",
+        "source": "Planck 2015 XI, PDF p.63",
+        "total": 12
+      },
+      "TTTEEE_total_nuisance": 27,
+      "cross_check": "Table 10 of the same paper (PDF p.21) lists 15 temperature and instrument entries and 12 polarised dust entries, 27 in all. The prose and the table agree."
+    },
+    "beam_treatment": {
+      "quote": "Beam eigenmode amplitudes require a correlation matrix to fully describe their joint prior and so do not appear in the table; they are internally marginalized over rather than explicitly sampled.",
+      "source": "Planck 2015 XI Table 10 footnote a, PDF p.21",
+      "and": "Section 7 adds that additional nuisance parameters, in particular those associated with beam uncertainties, 'were found to have a negligible impact, and can be kept fixed in the baseline likelihood'."
+    },
+    "multipole_cuts": {
+      "source": "Planck 2015 XI Table 9, PDF p.16",
+      "TT": {
+        "100x100": "30-1197",
+        "143x143": "30-1996",
+        "143x217": "30-2508",
+        "217x217": "30-2508"
+      },
+      "TE": {
+        "100x100": "30-999",
+        "100x143": "30-999",
+        "100x217": "505-999",
+        "143x143": "30-1996",
+        "143x217": "505-1996",
+        "217x217": "505-1996"
+      },
+      "EE": {
+        "100x100": "30-999",
+        "100x143": "30-999",
+        "100x217": "505-999",
+        "143x143": "30-1996",
+        "143x217": "505-1996",
+        "217x217": "505-1996"
+      }
+    },
+    "cosmological_priors": {
+      "source": "Planck 2015 XI Table 17, PDF p.41",
+      "omega_b": "[0.005, 0.1]",
+      "omega_c": "[0.001, 0.99]",
+      "100theta_MC": "[0.5, 10.0]",
+      "tau_flat": "[0.01, 0.8]",
+      "tau_gaussian_variant": "(0.07 +/- 0.02)",
+      "n_s": "[0.8, 1.2]",
+      "ln(1e10 A_s)": "[2, 4.0]",
+      "N_eff": "[0.05, 10.0], baseline 3.046",
+      "Y_P": "[0.1, 0.5], baseline BBN",
+      "A_L": "[0.0, 10], baseline 1",
+      "H0": "[20, 100]",
+      "footnote": "The table footnote says 'These parameters are the same as for the previous release.' The parameter SET is indeed the same, but two of the ranges are not: 2013 Table 5 gives n_s [0.9, 1.1] and ln(1e10 A_s) [2.7, 4.0] against 2015 Table 17's [0.8, 1.2] and [2, 4.0]. The footnote is naturally read as being about the set rather than the ranges, so this is not necessarily an error in either paper; it is a reason not to carry a prior range from one release to another on the strength of that sentence. Phase 6 takes every prior range from the run's own .inputparams."
+    },
+    "shipped_likelihood_metadata": {
+      "source": "the clik _mdb files of data/extracted/baseline_R2/plc_2.0",
+      "plik_dx11dr2_HM_v18_TT": {
+        "nbins": 215,
+        "n_component": 9,
+        "lmin": 30,
+        "lmax": 2508,
+        "m_channel_T": 3,
+        "m_channel_P": 0,
+        "lkl_type": "smica"
+      },
+      "plik_dx11dr2_HM_v18_TTTEEE": {
+        "nbins": 645,
+        "n_component": 13,
+        "lmin": 30,
+        "lmax": 2508,
+        "m_channel_T": 3,
+        "m_channel_P": 3,
+        "lkl_type": "smica"
+      },
+      "plik_lite_v18_TTTEEE": {
+        "lkl_type": "plik_cmbonly",
+        "cmbonly_version": 18,
+        "lmin": 30,
+        "lmax": 2508
+      },
+      "commander_rc2_v1.1_l2_29_B": {
+        "lkl_type": "gibbs_gauss",
+        "lmin": 2,
+        "lmax": 29,
+        "delta_l": 29,
+        "free_calib": "A_planck"
+      },
+      "lowl_SMW_70_dx11d_2014_10_03_v5c_Ap": {
+        "lkl_type": "bflike_smw",
+        "lmin": 2,
+        "lmax": 29,
+        "free_calib": "A_planck",
+        "params_bflike_ini": "lmax=64, lswitch=29, project_mondip=.true., clfiducial='camb_tau0.06_r0.00_Aprior.dat'"
+      }
+    },
+    "component_count_across_releases": "plik TTTEEE has n_component 13 in PR2 and 15 in PR3; plik TT has 9 in PR2 and 10 in PR3. nbins is 645 for TTTEEE and 215 for TT in both. The component count is the likelihood's internal foreground decomposition, not a parameter count, and Phase 5 must not read it as one."
+  }
+}

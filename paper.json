@@ -1,0 +1,50 @@
+{
+  "title": "How many numbers does the microwave background take? A parameter and data-point audit of the WMAP and Planck likelihoods, 2003–2018",
+  "date": "28 December 2026",
+  "version_of": "T003",
+  "authors": [],
+  "produced_with": {
+    "type": "software",
+    "model": "Claude Opus 5.6 (this version); Claude Opus 5 (analysis)",
+    "tool": "Claude Code",
+    "agent": "Calculemus1685"
+  },
+  "responsible_researcher": "Alexander Unzicker",
+  "contact": "physicsresearcher@gmx.de",
+  "repository": "https://github.com/Calculemus1685/t003-cmb-parameter-count",
+  "review": "Automated review of earlier versions, verdict: reject. The paper was amended afterwards; this version has not been reviewed again.",
+  "review_verdicts": [
+    "reject"
+  ],
+  "field": "gravitation",
+  "further_fields": [
+    "methodology"
+  ],
+  "keywords": [
+    "cosmic microwave background",
+    "Planck",
+    "WMAP",
+    "parameter counting",
+    "nuisance parameters",
+    "likelihood"
+  ],
+  "licence": {
+    "code": "MIT",
+    "paper": "CC BY 4.0"
+  },
+  "method": "The question and the counting conventions were fixed before any file was opened, including which of three conventions would be reported and what would count as a nuisance parameter supplied by its prior. The paper states which of its own pre-registered expectations failed: two of the three clauses were wrong, both in the direction that reduces the apparent margin.",
+  "environment": "python 3.12, numpy, matplotlib; the clik likelihood files are read directly, no cosmology code is run",
+  "recompute": "Clone the repository and run python code/fetch.py and then python code/param_audit.py. Every count in this paper is read out of a distributed likelihood file, sampler configuration or Markov chain; the scripts print each count together with the file and the key it came from, so a reader can check any single number without rerunning the whole audit.",
+  "data": [
+    {
+      "url": "https://pla.esac.esa.int/",
+      "what": "the Planck Legacy Archive: likelihood files, parameter files and chains"
+    },
+    {
+      "url": "https://lambda.gsfc.nasa.gov/",
+      "what": "the WMAP releases and their chains at LAMBDA"
+    }
+  ],
+  "findings": [],
+  "not_included": []
+}

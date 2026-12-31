@@ -1,0 +1,24 @@
+vintage,component,spectra,ell_ranges_used,N1,N2,N3_fsky1,N4,label
+Planck 2018 (PR3),plik_rd12_HM_v22b_TTTEEE,"EE,TE,TT",EE 30-1996; TE 30-1996; TT 30-2508,2289,613,14268399,1058.4,demonstrated
+Planck 2018 (PR3),commander_dx12_v3_2_29,TT,TT 2-29,28,28,896,,demonstrated
+Planck 2018 (PR3),simall_100x143_offlike5_EE_Aplanck_B,EE,EE 2-29,28,28,896,,demonstrated
+Planck 2018 (PR3),lensing_smicadx12_consext8,phiphi,phiphi 8-400,9,9,160737,8.8,demonstrated
+Planck 2018 (PR3),TOTAL,,,2354,678,14430928,,demonstrated
+"Planck 2018 (PR3) high-ell TT only, for comparison",plik_rd12_HM_v22_TT,TT,TT 30-2508,765,215,6294181,269.8,demonstrated
+"Planck 2018 (PR3) high-ell TT only, for comparison",TOTAL,,,765,215,6294181,269.8,demonstrated
+Planck 2015 (PR2),plik_dx11dr2_HM_v18_TT,TT,TT 30-2508,765,215,6294181,268.1,indicated
+Planck 2015 (PR2),lowl_SMW_70_dx11d_2014_10_03_v5c_Ap,"BB,EE,TE,TT",BB 2-29; EE 2-29; TE 2-29; TT 2-29,112,112,3584,,indicated
+Planck 2015 (PR2),TOTAL,,,877,327,6297765,,indicated
+"Planck 2015 (PR2) high-ell TT,TE,EE, for comparison",plik_dx11dr2_HM_v18_TTTEEE,"EE,TE,TT",EE 30-1996; TE 30-1996; TT 30-2508,2289,613,14268399,1059.7,demonstrated
+"Planck 2015 (PR2) high-ell TT,TE,EE, for comparison",TOTAL,,,2289,613,14268399,1059.7,demonstrated
+Planck 2015 (PR2) alternative low-ell reading,commander_rc2_v1.1_l2_29_B,TT,TT 2-29,28,28,896,,demonstrated
+Planck 2015 (PR2) alternative low-ell reading,TOTAL,,,28,28,896,,demonstrated
+Planck 2013 (PR1),CAMspec_v6.2TN,TT,TT 50-2500,7104,2451,6252501,,indicated
+Planck 2013 (PR1),commander_v4.1_lm49,TT,TT 2-49,48,48,2496,,indicated
+Planck 2013 (PR1),lowlike_v22,"BB,EE,TE",BB 2-32; EE 2-32; TE 2-32,93,93,3255,,indicated
+Planck 2013 (PR1),TOTAL,,,7245,2592,6258252,,indicated
+WMAP 1-year (2003),TOTAL (single coadded likelihood),"TE,TT",TE 2-450; TT 2-900,1348,1348,1015194,,demonstrated
+WMAP 3-year (2006),TOTAL (single coadded likelihood),"BB,EE,TE,TT",BB 2-23; EE 2-23; TE 2-450; TT 2-1000,1492,1492,1206538,,demonstrated
+WMAP 5-year (2008),TOTAL (single coadded likelihood),"BB,EE,TE,TT",BB 2-23; EE 2-23; TE 2-450; TT 2-1000,1492,1492,1206538,,demonstrated
+WMAP 7-year (2011),TOTAL (single coadded likelihood),"BB,EE,TE,TT",BB 2-23; EE 2-23; TE 2-800; TT 2-1200,2042,2042,2085138,,demonstrated
+WMAP 9-year (2013),TOTAL (single coadded likelihood),"BB,EE,TE,TT",BB 2-23; EE 2-23; TE 2-800; TT 2-1200,2042,2042,2085138,,demonstrated
